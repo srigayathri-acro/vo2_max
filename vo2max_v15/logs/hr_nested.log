@@ -1,0 +1,34 @@
+fixed bmi+slope (current v15)      MAE all 4.14  cpet 2.64
+fixed bmi+slope_norm+rest HR       MAE all 4.16  cpet 2.57
+fixed bmi+slope_norm               MAE all 4.17  cpet 2.71
+fixed bmi+slope+rest HR            MAE all 4.22  cpet 2.62
+fixed bmi+slope+rel_hr_300         MAE all 4.22  cpet 2.68
+fixed bmi+slope+HR onset           MAE all 4.32  cpet 2.82
+fixed bmi+slope+max HR             MAE all 4.40  cpet 2.90
+fixed bmi+slope+HR recovery        MAE all 4.47  cpet 2.74
+fixed bmi+slope+max HR+rest HR     MAE all 4.49  cpet 2.95
+fixed bmi+slope+Uth(max/rest)      MAE all 4.59  cpet 3.15
+fixed bmi+rel_hr_300               MAE all 6.74  cpet 5.36
+nested Yesh 40.9 bmi+slope_norm+rest HR
+nested Ganesh 42.5 bmi+slope (current v15)
+nested Abhisek 53.1 bmi+slope+rel_hr_300
+nested Karthikrishna 22.8 bmi+slope_norm
+nested Nirmal Kumar 67.4 bmi+slope+rel_hr_300
+nested Surendhar G 58.5 bmi+slope_norm
+nested Manoj Kumar S 58.5 bmi+slope_norm
+nested Niruba 56.8 bmi+slope_norm+rest HR
+nested Pragadeesh SK 55.3 bmi+slope_norm
+nested Gokul V 52.8 bmi+slope_norm+rest HR
+nested Akash Raj 55.2 bmi+slope+rest HR
+nested Rahul Balaji 54.4 bmi+slope+rest HR
+nested Vasan C 59.0 bmi+slope+rest HR
+nested Ajay D 58.3 bmi+slope_norm
+nested Sarabeshwar L 54.3 bmi+slope_norm+rest HR
+nested Vignesh V 57.9 bmi+slope (current v15)
+nested Sri Ashwath 58.9 bmi+slope+rest HR
+nested Gokul Krishna 57.4 bmi+slope (current v15)
+nested Jayaraman T 55.9 bmi+slope_norm
+nested Mithra M R 68.7 bmi+slope_norm+rest HR
+nested Yuvan Shravan S 56.0 bmi+slope (current v15)
+ALL MAE 4.88 RMSD 6.75 within5 67%
+CPET MAE 3.34 RMSD 4.22 within5 76%

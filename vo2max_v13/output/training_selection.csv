@@ -1,0 +1,21 @@
+athlete,vo2_range,vo2max,label_source,session_type,hours_used,selected_for_training,selection_reason,flags
+Nirmal Kumar,high,61.5,cpet,free_training,46.75,True,high: only athlete(s) available in this range,
+Karthikrishna,low,26.2,cpet,ramp_test,0.39,True,v12 training athlete (required),VO2max < 30 (check test)
+Yesh,low,38.3,cpet,ramp_test,0.51,True,v12 training athlete (required),RER<1.10 (maybe not maximal)
+Ganesh,low,44.4,cpet,ramp_test,0.3,True,v12 training athlete (required),
+Abhisek,low,44.6,cpet,ramp_test,0.31,True,v12 training athlete (required),
+Yuvan Shravan S,low,42.2,table,free_training,34.13,False,not selected -> external test,label from labels.csv (no CPET workbook)
+Sarabeshwar L,mid,50.6,cpet,free_training,73.04,True,"mid: best data quality (flags=0), spreads range, 73 h wearable",
+Rahul Balaji,mid,56.6,cpet,free_training,57.47,True,"mid: best data quality (flags=0), spreads range, 57 h wearable",
+Surendhar G,mid,58.9,cpet,free_training,66.31,True,"mid: best data quality (flags=0), spreads range, 66 h wearable",
+Manoj Kumar S,mid,59.6,cpet,free_training,62.87,True,"mid: best data quality (flags=0), spreads range, 63 h wearable",
+Gokul Krishna,mid,47.1,table,free_training,327.85,False,not selected -> external test,label from labels.csv (no CPET workbook)
+Gokul V,mid,49.0,cpet,free_training,97.7,False,not selected -> external test,CPET shorter than 12 min
+Mithra M R,mid,50.0,table,free_training,272.09,False,not selected -> external test,label from labels.csv (no CPET workbook)
+Vasan C,mid,54.2,cpet,free_training,51.79,False,not selected -> external test,wearable 80 d away from CPET date
+Niruba,mid,56.0,cpet,free_training,47.02,False,not selected -> external test,RER<1.10 (maybe not maximal)
+Vignesh V,mid,56.3,table,free_training,102.01,False,not selected -> external test,label from labels.csv (no CPET workbook)
+Akash Raj,mid,57.0,cpet,free_training,51.64,False,not selected -> external test,
+Pragadeesh SK,mid,57.3,cpet,free_training,34.2,False,not selected -> external test,
+Jayaraman T,mid,58.8,table,free_training,454.2,False,not selected -> external test,label from labels.csv (no CPET workbook)
+Ajay D,mid,59.4,cpet,free_training,54.06,False,not selected -> external test,

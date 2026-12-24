@@ -1,0 +1,49 @@
+# VO2max v13 - SAME model/pipeline as vo2_v12, trained on a BALANCED set of athletes across VO2max ranges.
+# Source data is read-only from the earlier project folders.
+roots:
+  v11_wear: ../vo2max_v11/data/dataset/WEARABLE
+  v11_cpet: ../vo2max_v11/data/dataset/CPET
+  v12_cpet: ../vo2_v12/data
+  v9_wear:  ../vo2max_V9/project/data/wearable
+paths: {output_dir: output, models_dir: models, logs_dir: logs, cache_dir: cache}
+
+ranges:            # mL/kg/min
+  low:  [0, 45]
+  mid:  [45, 60]
+  high: [60, 200]
+
+selection:
+  forced: [Yesh, Ganesh, Abhisek, Karthikrishna]   # the 4 v12 training athletes (low range)
+  per_range: 4                                      # target athletes per range (balanced); fewer if not enough exist
+  # "best" = CPET-workbook label first, then fewest data-quality flags, then the VO2max values spread across the range,
+  # then most wearable hours. Labels are never chosen by model accuracy (that would leak the test set).
+
+# Pool of every athlete that has wearable HR/RMS + a VO2max label.
+pool:
+  - {name: Yesh,          wear_root: v11_wear, wearable_folder: "Yesh_Ganesh_Abhisek_Karthikrishna", label: cpet, cpet_root: v12_cpet, cpet_file: "Yesh",          session_type: ramp_test, shared_folder: true}
+  - {name: Ganesh,        wear_root: v11_wear, wearable_folder: "Yesh_Ganesh_Abhisek_Karthikrishna", label: cpet, cpet_root: v12_cpet, cpet_file: "Ganesh",        session_type: ramp_test, shared_folder: true}
+  - {name: Abhisek,       wear_root: v11_wear, wearable_folder: "Yesh_Ganesh_Abhisek_Karthikrishna", label: cpet, cpet_root: v12_cpet, cpet_file: "Abhisek",       session_type: ramp_test, shared_folder: true}
+  - {name: Karthikrishna, wear_root: v11_wear, wearable_folder: "Yesh_Ganesh_Abhisek_Karthikrishna", label: cpet, cpet_root: v12_cpet, cpet_file: "Karthikrishna", session_type: ramp_test, shared_folder: true}
+  - {name: Nirmal Kumar,  wear_root: v11_wear, wearable_folder: "Nirmal Kumar",  label: cpet, cpet_root: v11_cpet, cpet_file: "Nirmal",      session_type: free_training}
+  - {name: Surendhar G,   wear_root: v11_wear, wearable_folder: "Surendhar G",   label: cpet, cpet_root: v11_cpet, cpet_file: "Surendhar",   session_type: free_training}
+  - {name: Manoj Kumar S, wear_root: v11_wear, wearable_folder: "Manoj kumar S", label: cpet, cpet_root: v11_cpet, cpet_file: "Manoj Kumar", session_type: free_training}
+  - {name: Niruba,        wear_root: v11_wear, wearable_folder: "Niruba",        label: cpet, cpet_root: v11_cpet, cpet_file: "Niruba",      session_type: free_training}
+  - {name: Pragadeesh SK, wear_root: v11_wear, wearable_folder: "Pragadeesh SK", label: cpet, cpet_root: v11_cpet, cpet_file: "Pragadeesh",  session_type: free_training}
+  - {name: Gokul V,       wear_root: v11_wear, wearable_folder: "Gokul V",       label: cpet, cpet_root: v11_cpet, cpet_file: "Gokul",       session_type: free_training}
+  - {name: Akash Raj,     wear_root: v11_wear, wearable_folder: "Akash Raj",     label: cpet, cpet_root: v11_cpet, cpet_file: "Akash Raj",   session_type: free_training}
+  - {name: Rahul Balaji,  wear_root: v11_wear, wearable_folder: "Rahul Balaji",  label: cpet, cpet_root: v11_cpet, cpet_file: "Rahul",       session_type: free_training}
+  - {name: Vasan C,       wear_root: v11_wear, wearable_folder: "Vasan C",       label: cpet, cpet_root: v11_cpet, cpet_file: "Vasan",       session_type: free_training}
+  - {name: Ajay D,        wear_root: v11_wear, wearable_folder: "Ajay D",        label: cpet, cpet_root: v11_cpet, cpet_file: "Ajay",        session_type: free_training}
+  - {name: Sarabeshwar L, wear_root: v11_wear, wearable_folder: "Sarabeshwar L", label: cpet, cpet_root: v11_cpet, cpet_file: "Sarabeshwar", session_type: free_training}
+  - {name: Gokul Krishna,   wear_root: v9_wear, wearable_folder: "Gokul Krishna",   label: table, vo2max: 47.1, age: 21, sex: M, weight_kg: 67,   height_cm: 180, session_type: free_training}
+  - {name: Vignesh V,       wear_root: v9_wear, wearable_folder: "Vignesh V",       label: table, vo2max: 56.3, age: 19, sex: M, weight_kg: 60,   height_cm: 177, session_type: free_training}
+  - {name: Jayaraman T,     wear_root: v9_wear, wearable_folder: "Jayaraman T",     label: table, vo2max: 58.8, age: 22, sex: M, weight_kg: 67.5, height_cm: 182, session_type: free_training}
+  - {name: Mithra M R,      wear_root: v9_wear, wearable_folder: "Mithra M R",      label: table, vo2max: 50.0, age: 25, sex: F, weight_kg: 40,   height_cm: 157, session_type: free_training}
+  - {name: Yuvan Shravan S, wear_root: v9_wear, wearable_folder: "Yuvan Shravan S", label: table, vo2max: 42.2, age: 19, sex: M, weight_kg: 70,   height_cm: 178, session_type: free_training}
+
+cpet: {sheet: Data, header_scan_rows: 12, vo2max_source: results_sheet, exclude_if_rer_below: null, timezone_offset_hours: 5.5}
+shared_session: {pad_s: 120}
+cleaning: {hr_min: 35, hr_max: 230, hr_jump_fraction: 0.20, hr_jump_max_gap_s: 10, rms_max: 10000}
+windowing: {window_s: 60, step_s: 10, max_interp_gap_s: 9, min_valid_fraction: 0.70}
+features: {hr_max_percentile: 99.5, hr_rest_percentile: 2, slope_rms_lo: 50, slope_rms_hi: 700, hrr_band: [0.5, 0.8]}
+model: {seed: 42, ridge_alpha: 0.000001, et_trees: 400, et_min_leaf: 2, within_ci: [2, 3, 5], interval_quantile: 0.8}

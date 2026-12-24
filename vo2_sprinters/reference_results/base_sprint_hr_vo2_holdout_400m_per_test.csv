@@ -1,0 +1,9 @@
+file,athlete,lab_vo2max,measured_peak30,predicted_vo2max,vo2max_at_hrmax,curve_R2,curve_RMSE,curve_MAE,vo2max_abs_err,vo2max_pct_err,at_hrmax_abs_err
+400 m Akash Raj 20250624 CPET BxB_20250923151619.xlsx,Akash Raj,57.0,57.46,56.98,56.88,0.71,8.0,6.78,0.02,0.04,0.12
+400m Gnanadhesik M Excel file.xlsx,Gnanadhesik M,63.1,65.13,58.18,58.11,0.9,4.91,4.12,4.92,7.8,4.99
+400m Naganathan pandi 20250311 CPET BxB_20250326103612 (1).xlsx,Naganathan pandi,65.4,65.3,50.76,50.49,0.86,6.28,4.92,14.64,22.38,14.91
+400m Rahul Balaji Excel file (1).xlsx,Rahul Balaji,56.6,56.97,54.54,54.14,0.58,9.86,8.54,2.06,3.63,2.46
+400m Vasan C 20250311 CPET BxB_20250923151924.xlsx,Vasan C,67.2,67.49,58.95,59.19,0.92,4.57,3.77,8.25,12.28,8.01
+400m Vasan C Excel file (1).xlsx,Vasan C,54.2,54.77,57.21,57.29,0.82,5.64,4.96,3.01,5.56,3.09
+D Ajay 20250303 CPET BxB_20250519152435 (2).xlsx,Ajay,59.4,60.22,56.44,56.39,0.88,5.36,3.91,2.96,4.98,3.01
+L Sarabeshwar 20250125 CPET BxB_20250923145205.xlsm,Sarabeshwar,50.6,51.78,48.32,47.89,0.85,4.88,3.67,2.28,4.51,2.71

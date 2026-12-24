@@ -1,0 +1,14 @@
+athlete,feature,value,train_min,train_max
+Nirmal Kumar,bmi,17.4523,19.4691,27.6364
+Manoj Kumar S,bmi,19.4007,19.4691,27.6364
+Nirmal Kumar,slope,0.0357,0.107,0.1791
+Surendhar G,slope,0.0338,0.107,0.1791
+Manoj Kumar S,slope,0.0788,0.107,0.1791
+Niruba,slope,0.0343,0.107,0.1791
+Pragadeesh SK,slope,0.0681,0.107,0.1791
+Gokul V,slope,0.0653,0.107,0.1791
+Akash Raj,slope,0.0453,0.107,0.1791
+Rahul Balaji,slope,0.0531,0.107,0.1791
+Vasan C,slope,0.0504,0.107,0.1791
+Ajay D,slope,0.0415,0.107,0.1791
+Sarabeshwar L,slope,0.066,0.107,0.1791

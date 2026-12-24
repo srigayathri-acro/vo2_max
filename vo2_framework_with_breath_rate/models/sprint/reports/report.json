@@ -1,0 +1,312 @@
+{
+  "sport": "sprint",
+  "refit_on_train_and_test": true,
+  "layer1_validation_LOGO": {
+    "extra_trees": {
+      "n": 8597,
+      "R2": 0.864,
+      "RMSE": 6.26,
+      "MAE": 4.91,
+      "MAPE_%": 21.6,
+      "bias": -0.04,
+      "LoA_95": [
+        -12.32,
+        12.23
+      ],
+      "pearson_r": 0.929
+    },
+    "hist_gb": {
+      "n": 8597,
+      "R2": 0.853,
+      "RMSE": 6.5,
+      "MAE": 4.97,
+      "MAPE_%": 22.7,
+      "bias": -0.11,
+      "LoA_95": [
+        -12.86,
+        12.63
+      ],
+      "pearson_r": 0.925
+    },
+    "ridge_hr": {
+      "n": 8597,
+      "R2": 0.788,
+      "RMSE": 7.81,
+      "MAE": 6.47,
+      "MAPE_%": 27.4,
+      "bias": -0.02,
+      "LoA_95": [
+        -15.34,
+        15.29
+      ],
+      "pearson_r": 0.888
+    }
+  },
+  "layer1_chosen": "extra_trees",
+  "activity": {
+    "per_athlete": [
+      {
+        "athlete": "Ajay D",
+        "edges_rms": [
+          19,
+          186
+        ],
+        "share_rest_moving_sprint": [
+          0.33,
+          0.57,
+          0.1
+        ],
+        "mean_hr_rest_moving_sprint": [
+          104.9,
+          120.6,
+          136.8
+        ]
+      },
+      {
+        "athlete": "Akash Raj",
+        "edges_rms": [
+          24,
+          191
+        ],
+        "share_rest_moving_sprint": [
+          0.35,
+          0.55,
+          0.11
+        ],
+        "mean_hr_rest_moving_sprint": [
+          112.3,
+          131.8,
+          140.4
+        ]
+      },
+      {
+        "athlete": "Gokul Krishna",
+        "edges_rms": [
+          36,
+          196
+        ],
+        "share_rest_moving_sprint": [
+          0.43,
+          0.47,
+          0.09
+        ],
+        "mean_hr_rest_moving_sprint": [
+          112.7,
+          130.0,
+          146.1
+        ]
+      },
+      {
+        "athlete": "Gokul V",
+        "edges_rms": [
+          17,
+          156
+        ],
+        "share_rest_moving_sprint": [
+          0.42,
+          0.51,
+          0.07
+        ],
+        "mean_hr_rest_moving_sprint": [
+          93.8,
+          110.5,
+          120.3
+        ]
+      },
+      {
+        "athlete": "Jayaraman T",
+        "edges_rms": [
+          21,
+          174
+        ],
+        "share_rest_moving_sprint": [
+          0.38,
+          0.54,
+          0.08
+        ],
+        "mean_hr_rest_moving_sprint": [
+          102.0,
+          120.4,
+          139.1
+        ]
+      },
+      {
+        "athlete": "Manojkumar S",
+        "edges_rms": [
+          38,
+          203
+        ],
+        "share_rest_moving_sprint": [
+          0.39,
+          0.51,
+          0.1
+        ],
+        "mean_hr_rest_moving_sprint": [
+          98.9,
+          118.3,
+          131.0
+        ]
+      },
+      {
+        "athlete": "Mithra M R",
+        "edges_rms": [
+          25,
+          258
+        ],
+        "share_rest_moving_sprint": [
+          0.27,
+          0.22,
+          0.52
+        ],
+        "mean_hr_rest_moving_sprint": [
+          94.9,
+          109.0,
+          150.0
+        ]
+      },
+      {
+        "athlete": "Nirmal Kumar",
+        "edges_rms": [
+          37,
+          185
+        ],
+        "share_rest_moving_sprint": [
+          0.58,
+          0.38,
+          0.05
+        ],
+        "mean_hr_rest_moving_sprint": [
+          109.8,
+          122.7,
+          133.9
+        ]
+      },
+      {
+        "athlete": "Sarabeshwar L",
+        "edges_rms": [
+          3,
+          29
+        ],
+        "share_rest_moving_sprint": [
+          0.19,
+          0.34,
+          0.47
+        ],
+        "mean_hr_rest_moving_sprint": [
+          92.6,
+          100.8,
+          121.4
+        ]
+      },
+      {
+        "athlete": "Vignesh V",
+        "edges_rms": [
+          25,
+          188
+        ],
+        "share_rest_moving_sprint": [
+          0.46,
+          0.48,
+          0.06
+        ],
+        "mean_hr_rest_moving_sprint": [
+          103.6,
+          127.2,
+          134.3
+        ]
+      },
+      {
+        "athlete": "Yuvan Shravan S",
+        "edges_rms": [
+          25,
+          201
+        ],
+        "share_rest_moving_sprint": [
+          0.46,
+          0.49,
+          0.04
+        ],
+        "mean_hr_rest_moving_sprint": [
+          94.3,
+          106.9,
+          119.8
+        ]
+      }
+    ],
+    "global_edges_rms": [
+      25,
+      188
+    ],
+    "spearman_session_mean_logRMS_vs_device_movement_load": 0.576
+  },
+  "stationary_vo2_cap_ml_kg_min": 20.7,
+  "vo2max_calibration": {
+    "k": 0.95,
+    "mean_raw": 54.77442022574348,
+    "mean_label": 55.875857142857136,
+    "band": 6.23,
+    "logo_mae": 4.4,
+    "logo_rmse": 6.23,
+    "n": 28
+  },
+  "vo2max_baseline_group_mean_MAE": 5.16,
+  "vo2max_validation_by_source": {
+    "lab": {
+      "n": 19,
+      "R2": 0.302,
+      "RMSE": 5.28,
+      "MAE": 3.96,
+      "MAPE_%": 7.0,
+      "bias": -1.28,
+      "LoA_95": [
+        -11.32,
+        8.75
+      ],
+      "pearson_r": 0.593
+    },
+    "wearable": {
+      "n": 9,
+      "R2": -0.358,
+      "RMSE": 7.12,
+      "MAE": 4.57,
+      "MAPE_%": 9.5,
+      "bias": 2.71,
+      "LoA_95": [
+        -10.19,
+        15.62
+      ],
+      "pearson_r": 0.12
+    }
+  },
+  "rf_model": {
+    "cv_hr_only": {
+      "n": 8597,
+      "R2": 0.864,
+      "RMSE": 6.26,
+      "MAE": 4.91,
+      "MAPE_%": 21.6,
+      "bias": -0.04,
+      "LoA_95": [
+        -12.32,
+        12.23
+      ],
+      "pearson_r": 0.929
+    },
+    "cv_hr_rf": {
+      "n": 8597,
+      "R2": 0.863,
+      "RMSE": 6.28,
+      "MAE": 4.94,
+      "MAPE_%": 19.9,
+      "bias": -0.5,
+      "LoA_95": [
+        -12.78,
+        11.77
+      ],
+      "pearson_r": 0.929
+    },
+    "cv_rmse_gain": -0.003,
+    "min_gain_required": 0.05,
+    "use": false
+  }
+}

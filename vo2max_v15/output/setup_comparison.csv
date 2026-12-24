@@ -1,0 +1,298 @@
+setup,MAE_all,MAE_cpet
++-120d | bmi+slope | huber | train: CPET labels only,4.144884903670667,2.6389123252499727
+all | bmi+slope+hr_rest | huber | train: CPET labels only,4.150039761828448,2.6039305220888314
++-120d | bmi+slope+hr_rest | huber | train: CPET labels only,4.1772164194751795,2.652575267369954
++-60d | bmi+slope | huber | train: CPET labels only,4.252763911535099,2.729180475873722
+all | bmi+slope+hr_rest | huber | train: all labels,4.253708551698087,2.6399766223600016
++-120d | bmi+slope+hr_ratio | ridge1 | train: CPET labels only,4.27512380179226,2.7556047775424615
++-120d | bmi+slope | ridge1 | train: CPET labels only,4.309212839797441,2.873560291903875
++-60d | bmi+slope+hr_rest | huber | train: CPET labels only,4.360214290026876,2.8429136317968142
++-120d | bmi+slope+hr_rest | huber | train: all labels,4.360864262838403,2.799044362218063
++-60d | bmi+slope | ridge1 | train: CPET labels only,4.373430826761823,2.93221272626547
+all | bmi+slope | huber | train: CPET labels only,4.3785710389506685,2.970330688499451
++-120d | bmi+slope | ols | train: CPET labels only,4.4217614884937415,2.98712154603699
++-60d | ramp+bmi+slope+hr_rest | ridge5 | train: CPET labels only,4.427742344747567,2.990953357861792
++-120d | ramp+bmi+slope+hr_rest | ridge5 | train: CPET labels only,4.450936795245793,3.0221659426950227
++-60d | bmi+slope+hr_ratio | ridge1 | train: CPET labels only,4.454015984313413,2.9736842181776133
++-120d | bmi+slope+hr_rest | ridge1 | train: CPET labels only,4.482721458640854,2.926475404783575
++-60d | bmi+slope+hr_rest | ridge1 | train: CPET labels only,4.490574058837451,2.9402820734598465
++-60d | bmi+slope | ols | train: CPET labels only,4.491530737840601,3.050710333507791
++-120d | bmi+slope+hr_max | ridge1 | train: CPET labels only,4.498422048268555,3.0992871373370656
++-120d | bmi+slope+hr_max | ridge5 | train: CPET labels only,4.498545198984387,3.2141606655701103
++-60d | bmi+slope+hr_max | ridge1 | train: CPET labels only,4.499172363683119,3.0885250778654245
+all | bmi+slope | ridge1 | train: CPET labels only,4.50564481414092,3.0766337797239425
++-120d | bmi+slope+hr_rest | ridge5 | train: CPET labels only,4.52283654293139,3.1330204432178217
+all | bmi+slope | huber | train: all labels,4.529858369036698,3.1121501201995065
++-60d | ramp+bmi+slope+hr_ratio | ridge5 | train: CPET labels only,4.530918324645631,3.1525088080850017
++-120d | bmi+slope | ols | train: all labels,4.540726647178588,3.120028575044717
++-120d | ramp+bmi+slope | ridge5 | train: CPET labels only,4.565126673939571,3.247735547476385
+all | bmi+slope+hr_ratio | ridge1 | train: CPET labels only,4.570908366627045,3.0360795118443082
++-60d | bmi+slope+hr_max | ridge5 | train: CPET labels only,4.572421049613263,3.2960769810978867
+all | ramp+bmi+slope+hr_rest | ridge5 | train: CPET labels only,4.572572780369678,3.1274689951728534
++-120d | bmi+slope+hr_max+hr_rest | ridge5 | train: CPET labels only,4.577407453294728,3.259332943836004
++-120d | bmi+slope | ridge1 | train: all labels,4.578352931811893,3.2080631141440143
++-120d | bmi+slope+hr_reserve | ridge1 | train: CPET labels only,4.584767709407838,3.2405674963187376
+all | ramp+bmi+slope+hr_rest | huber | train: CPET labels only,4.585412222989205,3.13765013028486
++-120d | ramp+bmi+slope+hr_ratio | ridge5 | train: CPET labels only,4.589420265813243,3.233836806947391
++-60d | bmi+slope+hr_reserve | ridge1 | train: CPET labels only,4.59077497984339,3.2173913493315673
++-120d | bmi+slope | ridge5 | train: CPET labels only,4.5934647894717,3.3212054518744747
++-120d | bmi+slope+hr_ratio | ols | train: CPET labels only,4.595103893919807,3.1021358438940703
++-60d | ramp+bmi+slope | ridge5 | train: CPET labels only,4.602035923295231,3.282711422001013
++-60d | bmi+slope | ols | train: all labels,4.604039867991769,3.181011976555809
++-60d | bmi+slope+hr_max | ols | train: CPET labels only,4.604787893081056,3.182081151077643
++-120d | ramp+bmi+slope+hr_rest | ridge1 | train: CPET labels only,4.6059389906618025,3.0451951510406094
++-120d | bmi+slope+hr_max | ols | train: CPET labels only,4.606013178269478,3.1957401093231175
++-60d | bmi+slope+hr_rest | huber | train: all labels,4.607671209733687,3.078978982438012
++-120d | bmi+slope+hr_max+hr_rest | ridge1 | train: CPET labels only,4.612779520150593,3.136003152497164
+all | bmi+slope+hr_rest | ridge5 | train: CPET labels only,4.615098299928142,3.1863504536154137
++-120d | ramp+bmi+slope+hr_rest | huber | train: CPET labels only,4.623636327785283,3.2268234342857927
++-60d | bmi+slope+hr_max+hr_rest | ridge5 | train: CPET labels only,4.624840589713193,3.309560197462011
++-60d | bmi+slope+hr_rest | ridge5 | train: CPET labels only,4.6256515842639745,3.2566489540090324
++-60d | bmi+slope | ridge5 | train: CPET labels only,4.638015497528796,3.360496794769438
++-60d | bmi+slope | ridge1 | train: all labels,4.661643643259157,3.294918262716797
++-120d | bmi+slope | huber | train: all labels,4.662683044838768,3.2292724382941715
++-120d | bmi+slope+hr_reserve | ols | train: CPET labels only,4.668563866930616,3.2906220082694593
++-60d | ramp+bmi+slope+hr_rest | ridge1 | train: CPET labels only,4.6691883158629,3.1279939582906873
++-120d | bmi+slope+hr_ratio | ridge5 | train: CPET labels only,4.670066412188482,3.3963852134558206
++-60d | bmi+slope+hr_max+hr_rest | ridge1 | train: CPET labels only,4.6706050957811645,3.2062165132959253
+all | bmi+slope | ols | train: CPET labels only,4.6770076459692635,3.2581966283452513
++-60d | bmi+slope+hr_ratio | ridge5 | train: CPET labels only,4.68277282712349,3.393526307678293
++-120d | ramp+bmi+slope+hr_rest | huber | train: all labels,4.684705504453751,3.167132543261169
+all | bmi+slope | ols | train: all labels,4.700733408126713,3.285084618509473
++-120d | ramp+bmi+slope+hr_ratio | ridge1 | train: CPET labels only,4.7015237282657685,3.2115179495105384
+all | bmi+slope | ridge5 | train: CPET labels only,4.702197127491976,3.4274633443011777
++-60d | bmi+slope+hr_ratio | ols | train: CPET labels only,4.713321701123864,3.252355284582397
+all | ramp+bmi+slope+hr_rest | huber | train: all labels,4.715958139617348,3.1615586658936974
++-60d | ramp+bmi+slope | ridge1 | train: CPET labels only,4.718086952465801,3.3293921172689216
+all | bmi+slope+hr_ratio | ridge5 | train: CPET labels only,4.729245838838777,3.4279530939224734
++-60d | bmi+slope+hr_reserve | ols | train: CPET labels only,4.732827542323827,3.3424382796002576
+all | bmi+slope+hr_rest | ridge1 | train: CPET labels only,4.732912807167819,3.1374767118132
++-120d | ramp+bmi+slope | ridge1 | train: CPET labels only,4.733690454218655,3.361616981987935
++-60d | ramp+bmi+slope+hr_rest | huber | train: all labels,4.736725410295703,3.24324537656739
++-60d | ramp+bmi+slope+hr_ratio | ridge1 | train: CPET labels only,4.739777582845707,3.2672347567157507
+all | ramp+bmi+slope | ridge5 | train: CPET labels only,4.744356353853642,3.450961733194416
+all | bmi+slope+hr_max | ridge5 | train: CPET labels only,4.745445649475026,3.4907328913468696
+all | ramp+bmi+slope+hr_rest | ridge1 | train: CPET labels only,4.750890973969142,3.0844925378688153
+all | bmi+slope+hr_max+hr_rest | ridge1 | train: CPET labels only,4.752300884446884,3.231824666740438
++-120d | bmi+slope+hr_max | ridge1 | train: all labels,4.753366362023006,3.3643493297875953
+all | ramp+bmi+slope+hr_ratio | ridge5 | train: CPET labels only,4.760161508465812,3.400161983484126
++-60d | bmi+slope+hr_rest | ols | train: CPET labels only,4.762064061727058,3.227411591118774
++-120d | bmi+slope+hr_rest | ols | train: CPET labels only,4.772983784810394,3.2329303777556317
+all | bmi+slope | ridge1 | train: all labels,4.778158806470378,3.4250956823736445
+all | bmi+slope+hr_max+hr_rest | ridge5 | train: CPET labels only,4.789116750122663,3.4717256637490475
+all | bmi+slope+hr_max | ridge1 | train: CPET labels only,4.791118072609618,3.427195686167759
++-60d | ramp+bmi+slope+hr_rest | huber | train: CPET labels only,4.79839848486227,3.429715432332973
++-120d | bmi+slope+hr_max | ols | train: all labels,4.806507413925242,3.3712546145436773
++-60d | bmi+slope | huber | train: all labels,4.809516694383483,3.3497551709414957
+all | bmi+slope+hr_reserve | ridge1 | train: CPET labels only,4.82410096966913,3.504185908120711
++-60d | ramp+bmi+slope | ols | train: CPET labels only,4.838060258764304,3.449540377650333
++-120d | ramp+bmi+slope+hr_ratio | ols | train: CPET labels only,4.842657062554717,3.3279728377775797
++-60d | bmi+slope+hr_max | ridge1 | train: all labels,4.84563566934992,3.478041087530201
++-120d | bmi+slope+hr_max+hr_rest | ols | train: CPET labels only,4.874439333251422,3.3969148144838854
++-120d | slope | ols | train: all labels,4.876825231703798,3.979069711551345
++-120d | ramp+bmi+slope | ridge1 | train: all labels,4.8774892494940705,3.5480346652753276
++-60d | bmi+slope+hr_max | ols | train: all labels,4.885891058203656,3.4685785366731388
++-120d | ramp+bmi+slope | ols | train: CPET labels only,4.888755522521734,3.5266980108500854
++-120d | slope | ridge1 | train: all labels,4.892571399599467,4.021491799441085
++-120d | ramp+bmi+slope | ols | train: all labels,4.894260181471791,3.514483424998592
+all | bmi+slope+hr_max | ols | train: CPET labels only,4.897596982144964,3.521014143337804
++-60d | bmi+slope+hr_max+hr_rest | ols | train: CPET labels only,4.899016644118463,3.43071794564583
+all | ramp+bmi+slope+hr_ratio | ridge1 | train: CPET labels only,4.900306423326364,3.3447432337371388
++-120d | bmi+slope+hr_rest | ridge1 | train: all labels,4.905657269841562,3.403747640346541
++-120d | ramp+bmi+slope+hr_rest | ols | train: CPET labels only,4.913693568979194,3.318231757755513
++-60d | ramp+bmi+slope | ridge1 | train: all labels,4.923191652097306,3.5971700411967262
++-60d | slope+hr_rest | ols | train: all labels,4.924821610920018,4.030586696292906
++-120d | bmi+slope+hr_rest | ols | train: all labels,4.931236682970226,3.3480947014842877
++-60d | bmi+slope+hr_rest | ridge1 | train: all labels,4.936137068060168,3.4385947768705956
++-60d | bmi+slope+hr_reserve | ridge5 | train: CPET labels only,4.938935529690832,3.794745792132779
++-60d | ramp+bmi+slope+hr_ratio | ols | train: CPET labels only,4.941413334130555,3.466286812821739
++-60d | bmi+slope+hr_rest | ols | train: all labels,4.943722796918222,3.363761473064727
++-120d | bmi+slope+hr_max | ridge5 | train: all labels,4.947933561472327,3.7582276117969147
++-120d | bmi+slope+hr_reserve | ridge5 | train: CPET labels only,4.9582126129964115,3.8517454879366975
+all | bmi+slope+hr_ratio | ols | train: CPET labels only,4.958284216425516,3.4467998569943927
++-60d | slope | ols | train: all labels,4.959835922795729,4.0701997347029
++-60d | ramp+bmi+slope+hr_rest | ols | train: CPET labels only,4.96026692250976,3.385397458904589
++-60d | ramp+bmi+slope | ols | train: all labels,4.961652103258737,3.5927485441752687
++-120d | slope+hr_rest | ols | train: all labels,4.966380098724177,4.100248118436167
+all | bmi+slope+hr_max | ridge1 | train: all labels,4.968132658310427,3.5933629660674837
+all | bmi+slope+hr_max | ols | train: all labels,4.980394048944613,3.552642436962412
++-120d | ramp+bmi+slope | ridge5 | train: all labels,4.9817697281531945,3.8115985673920516
++-120d | bmi+slope | ridge5 | train: all labels,4.98630316141589,3.840784752739933
+all | bmi+slope+hr_reserve | ols | train: CPET labels only,4.986989485262414,3.6444998628720304
++-60d | slope | ridge1 | train: all labels,5.00276019961894,4.146733538707861
++-60d | slope+hr_rest | ridge1 | train: all labels,5.008764224849979,4.156301881741314
++-60d | ramp+bmi+slope | ridge5 | train: all labels,5.012109378068416,3.8411293148369507
++-60d | bmi+slope+hr_max | ridge5 | train: all labels,5.020971953509643,3.848461273987273
++-120d | slope+hr_ratio | ols | train: all labels,5.025862078227013,4.158840661963431
+all | ramp+bmi+slope | ridge1 | train: CPET labels only,5.027346942823829,3.6984327888654165
++-60d | slope+hr_ratio | ols | train: all labels,5.036038503143193,4.149039584400757
++-60d | bmi+slope | ridge5 | train: all labels,5.036525764546893,3.890178177303205
++-120d | slope+hr_rest | ridge1 | train: all labels,5.0551852670847435,4.2312991916748866
+all | bmi+slope+hr_rest | ols | train: CPET labels only,5.0558561061287675,3.466581473371678
++-60d | bmi+slope+hr_ratio | ols | train: all labels,5.073769632393254,3.5752383250280046
++-120d | slope | ols | train: CPET labels only,5.074066465189322,4.146067930054575
++-60d | slope+hr_ratio | ridge1 | train: all labels,5.078675983982864,4.230210996383092
++-60d | bmi+slope+hr_ratio | ridge1 | train: all labels,5.089831919878181,3.6651983168483526
+all | bmi+slope+hr_rest | ols | train: all labels,5.091356265084362,3.4465740656297594
++-120d | slope+hr_max | ols | train: all labels,5.0925023602666215,4.113162166155968
+all | bmi+slope+hr_rest | ridge1 | train: all labels,5.1063222208332935,3.567399105881639
++-120d | bmi+slope+hr_ratio | ridge1 | train: all labels,5.111397926625722,3.68333261019779
++-120d | slope+hr_ratio | ridge1 | train: all labels,5.113009332265061,4.2974888593031535
++-120d | bmi+slope+hr_ratio | ols | train: all labels,5.119210927188272,3.6139151947739356
++-120d | slope | ridge1 | train: CPET labels only,5.128426464322461,4.24446190366591
+all | ramp+bmi+slope | ridge1 | train: all labels,5.144164899119168,3.8617846842793817
+all | ramp+bmi+slope+hr_ratio | ols | train: CPET labels only,5.155098011986145,3.514781053228957
+all | ramp+bmi+slope | ridge5 | train: all labels,5.155232335064222,4.013114423852541
+all | bmi+slope+hr_reserve | ridge5 | train: CPET labels only,5.160498121366779,4.085186986017887
++-120d | bmi+slope+hr_max+hr_rest | ridge5 | train: all labels,5.163464085928129,3.9395843521102414
++-120d | slope+hr_rest | ols | train: CPET labels only,5.165404321813719,4.285984786431134
++-60d | bmi+slope+hr_reserve | ols | train: all labels,5.168689612506452,3.802466797888786
++-120d | slope+hr_max | ridge1 | train: all labels,5.169718585503604,4.2590493059945755
++-120d | bmi+slope+hr_reserve | ols | train: all labels,5.170201755129413,3.813777791056656
++-120d | ramp+bmi+slope+hr_rest | ridge5 | train: all labels,5.174272252813448,3.944829744999179
++-120d | bmi+slope+hr_reserve | ridge1 | train: all labels,5.175825807948534,3.8870388642077587
+all | bmi+slope+hr_max+hr_rest | ols | train: CPET labels only,5.178961810764695,3.6836300345736035
+all | bmi+slope+hr_max | ridge5 | train: all labels,5.181496682906437,4.013394394568818
++-120d | bmi+slope+hr_rest | ridge5 | train: all labels,5.1841383078263465,3.967217830818864
++-60d | slope | ols | train: CPET labels only,5.188497656258325,4.271614265471417
+all | bmi+slope | ridge5 | train: all labels,5.1890071216858855,4.0691267551761365
++-60d | slope+hr_max | ols | train: all labels,5.1920297129325075,4.2287220077207
+all | slope | ols | train: all labels,5.198902449278542,4.368060316645381
++-120d | slope+hr_rest | ridge1 | train: CPET labels only,5.203428134286521,4.360902359037368
+all | ramp+bmi+slope+hr_rest | ols | train: CPET labels only,5.203477644450968,3.504485325261795
++-60d | ramp+bmi+slope+hr_rest | ridge5 | train: all labels,5.205543837854397,3.976639122593613
++-60d | bmi+slope+hr_reserve | ridge1 | train: all labels,5.208581813097517,3.9138593363065324
++-60d | bmi+slope+hr_max+hr_rest | ridge5 | train: all labels,5.216211677661415,4.002725770070515
++-120d | ramp+bmi+slope+hr_ratio | ridge5 | train: all labels,5.2189970342563825,3.9889674091460914
++-60d | slope | ridge1 | train: CPET labels only,5.22108156790188,4.343986690845164
++-60d | ramp+bmi+slope+hr_rest | ridge1 | train: all labels,5.2253104608944,3.7777284858508824
++-60d | bmi+slope+hr_rest | ridge5 | train: all labels,5.228037526492748,4.01396404605323
+all | slope | ridge1 | train: all labels,5.233778486924614,4.434541751104666
++-120d | slope+hr_ratio | ols | train: CPET labels only,5.239196319035161,4.389133759252962
+all | ramp+bmi+slope | ols | train: all labels,5.2396282264371346,3.9247890360786357
++-60d | ramp+bmi+slope+hr_ratio | ridge5 | train: all labels,5.243938611434322,4.0168245824438396
++-120d | slope | ridge5 | train: all labels,5.24844057999896,4.535191202684503
++-120d | ramp+bmi+slope+hr_rest | ridge1 | train: all labels,5.251848775490022,3.8099005821261973
++-120d | slope+hr_ratio | ridge1 | train: CPET labels only,5.261509072048236,4.455330546032527
++-120d | bmi+slope+hr_reserve | ridge5 | train: all labels,5.265400314199359,4.183950567214675
++-60d | slope+hr_max | ridge1 | train: all labels,5.270035174757796,4.377503719250448
++-120d | bmi+slope+hr_max+hr_rest | ridge1 | train: all labels,5.273817716999565,3.838803686445653
++-120d | bmi+slope+hr_ratio | ridge5 | train: all labels,5.282267734646147,4.112082983737768
+all | bmi+slope+hr_max+hr_rest | et | train: all labels,5.28288777970782,4.475899030779829
++-60d | bmi+slope+hr_max+hr_rest | ridge1 | train: all labels,5.295213272256035,3.872517741881313
++-120d | bmi+slope+hr_max+hr_rest | et | train: all labels,5.296610607904111,4.570700204591612
+all | ramp+bmi+slope | ols | train: CPET labels only,5.2992038890184805,4.002806835569352
++-60d | bmi+slope+hr_ratio | ridge5 | train: all labels,5.301990783296948,4.12620302210648
++-60d | slope+hr_rest | ols | train: CPET labels only,5.312812562562566,4.446733173601994
++-60d | slope | ridge5 | train: all labels,5.319920380664822,4.614343359341769
++-60d | slope+hr_rest | ridge1 | train: CPET labels only,5.323480200179667,4.48859198811545
+all | bmi+slope+hr_ratio | ridge1 | train: all labels,5.327103865986586,3.853683164494973
++-120d | slope+hr_max | ols | train: CPET labels only,5.330688813212216,4.443836822353239
+all | bmi+slope+hr_max+hr_rest | ridge5 | train: all labels,5.345856050336881,4.104929581378793
++-60d | ramp+bmi+slope+hr_rest | ols | train: all labels,5.360920268582843,3.8452101840940545
++-60d | ramp+bmi+slope+hr_ratio | ridge1 | train: all labels,5.363640637854717,3.9522331938628135
++-60d | bmi+slope+hr_reserve | ridge5 | train: all labels,5.368446971682569,4.29091046597496
++-120d | slope+hr_max | ridge1 | train: CPET labels only,5.36919113567054,4.543989889742782
+all | bmi+slope+hr_ratio | ols | train: all labels,5.371395558514375,3.808856426379121
++-120d | slope+hr_rest | ridge5 | train: all labels,5.371660774916792,4.691824567639117
++-120d | slope+hr_ratio | ridge5 | train: CPET labels only,5.373779393397187,4.70465928416756
+all | bmi+slope+hr_reserve | ridge5 | train: all labels,5.379202448119462,4.29090293978501
++-60d | slope+hr_ratio | ols | train: CPET labels only,5.3802753371544085,4.535221304576895
++-60d | slope+hr_ratio | ridge1 | train: CPET labels only,5.382214193641552,4.573051451840528
+all | bmi+slope+hr_ratio | ridge5 | train: all labels,5.383261372693282,4.18682148900901
++-120d | ramp+bmi+slope+hr_rest | ols | train: all labels,5.383552895771605,3.8670735556651152
+all | ramp+bmi+slope+hr_rest | ridge5 | train: all labels,5.3838233671363,4.16648272195894
++-60d | slope+hr_rest | ridge5 | train: all labels,5.387434863085202,4.695831566371068
++-120d | slope+hr_max | ridge5 | train: all labels,5.387970759353232,4.6573512239542385
++-60d | slope+hr_ratio | ridge5 | train: all labels,5.3908455669466075,4.704121911805415
++-120d | slope+hr_ratio | ridge5 | train: all labels,5.391726713421392,4.734533578279899
++-120d | slope | ridge5 | train: CPET labels only,5.3926054503355525,4.6673711182933895
+all | bmi+slope+hr_reserve | ridge1 | train: all labels,5.392908054587309,4.099635599527535
+all | ramp+bmi+slope+hr_ratio | ridge5 | train: all labels,5.395898379326416,4.156391799449874
++-120d | bmi+slope+hr_max+hr_rest | ols | train: all labels,5.3963168825366905,3.891830086398767
+all | slope | ols | train: CPET labels only,5.420099984441273,4.559674808589614
+all | bmi+slope+hr_reserve | ols | train: all labels,5.4214731634417666,4.05895311112986
++-60d | bmi+slope+hr_max+hr_rest | ols | train: all labels,5.421789968956888,3.9353506327126495
++-120d | slope+hr_rest | ridge5 | train: CPET labels only,5.4290133127158215,4.727200592874593
+all | bmi+slope+hr_rest | ridge5 | train: all labels,5.430540021366393,4.219778227396232
+all | slope+hr_rest | ols | train: all labels,5.433018651938552,4.6661664388449555
++-60d | slope+hr_ratio | ridge5 | train: CPET labels only,5.434451992701253,4.742936223772807
++-120d | ramp+bmi+slope+hr_ratio | ridge1 | train: all labels,5.437973598546296,4.026578272397061
++-60d | slope+hr_max | ols | train: CPET labels only,5.438362649731308,4.549725547379516
++-60d | bmi+slope+hr_max+hr_rest | et | train: all labels,5.438905333100596,4.706643525315176
+all | bmi+slope+hr_max+hr_rest | ridge1 | train: all labels,5.464618000599482,3.979725084394977
+all | slope+hr_ratio | ols | train: all labels,5.466064802260643,4.697611258422796
++-60d | slope+hr_max | ridge1 | train: CPET labels only,5.466697012024396,4.642228919281034
+all | slope | ridge1 | train: CPET labels only,5.476493120148824,4.661349542313113
++-60d | slope | ridge5 | train: CPET labels only,5.477917348254422,4.760539708032282
++-60d | ramp+bmi+slope+hr_ratio | ols | train: all labels,5.491104046048788,4.021114096044408
++-60d | slope+hr_max | ridge5 | train: all labels,5.492589119776641,4.785044792064787
+all | slope+hr_rest | ridge1 | train: all labels,5.499749323757096,4.77041705869387
+all | slope+hr_max | ols | train: all labels,5.513380563668737,4.628473791298771
+all | slope+hr_max | ridge1 | train: all labels,5.517728296991417,4.6801497463222566
+all | slope+hr_ratio | ridge1 | train: all labels,5.523898343712869,4.8036394363513795
+all | ramp+bmi+slope+hr_rest | ridge1 | train: all labels,5.536722863532224,4.100092047171962
++-60d | slope+hr_rest | ridge5 | train: CPET labels only,5.538207436275087,4.843958418422726
+all | slope | ridge5 | train: all labels,5.552426477323123,4.903629261353141
++-120d | ramp+bmi+slope+hr_ratio | ols | train: all labels,5.571638940017109,4.092427467910317
++-120d | slope+hr_max | ridge5 | train: CPET labels only,5.582643452183341,4.9324144054017625
+all | slope+hr_rest | ols | train: CPET labels only,5.598700249344468,4.806590884090378
+all | bmi+slope+hr_max+hr_rest | ols | train: all labels,5.61658301674572,4.054923600268726
+all | slope+hr_rest | ridge1 | train: CPET labels only,5.651356189116681,4.9003987877806985
+all | slope+hr_ratio | ols | train: CPET labels only,5.656954425538893,4.902940594174277
+all | slope+hr_ratio | ridge5 | train: all labels,5.6627261424114,5.075601553291482
+all | slope+hr_rest | ridge5 | train: all labels,5.667090651762687,5.048266420216544
+all | ramp+bmi+slope+hr_ratio | ridge1 | train: all labels,5.681379186184953,4.230575007271759
+all | slope+hr_ratio | ridge1 | train: CPET labels only,5.692143636605887,4.989542607049314
++-60d | slope+hr_max | ridge5 | train: CPET labels only,5.695186287787434,5.059434452339743
+all | slope+hr_max | ridge1 | train: CPET labels only,5.703743234806626,4.9570178399397
+all | slope+hr_max | ols | train: CPET labels only,5.7065253291472695,4.914598995848833
+all | slope+hr_max | ridge5 | train: all labels,5.713919268057173,5.044756931324374
+all | slope+hr_ratio | ridge5 | train: CPET labels only,5.748113283846921,5.178778221162559
+all | slope | ridge5 | train: CPET labels only,5.748253636521642,5.096001822950203
+all | ramp+bmi+slope+hr_rest | ols | train: all labels,5.750343550352245,4.247867020286388
+all | slope+hr_max | ridge5 | train: CPET labels only,5.874321256942013,5.281985139859036
+all | slope+hr_rest | ridge5 | train: CPET labels only,5.885593728899155,5.2799237084439365
+all | ramp+bmi+slope+hr_ratio | ols | train: all labels,5.995702806822093,4.496904681119702
++-60d | bmi+slope+hr_max+hr_rest | gpr | train: all labels,6.012015306746926,4.913392944626903
++-120d | bmi+slope+hr_max+hr_rest | gpr | train: all labels,6.5260831254702945,5.510185849893978
+all | ramp+bmi+slope+hr_rest | gpr | train: CPET labels only,6.610850815739132,5.4694116576426035
++-60d | ramp+bmi+slope+hr_rest | gpr | train: CPET labels only,6.980430789517576,5.451442041824775
++-120d | bmi+uth | ridge5 | train: CPET labels only,6.988631694150642,6.320791367463875
+all | bmi+uth | ridge5 | train: CPET labels only,6.9887464521510525,6.334602635256018
++-60d | bmi+uth | ridge5 | train: CPET labels only,7.057605867442449,6.378465552283675
+all | bmi+slope+hr_max+hr_rest | gpr | train: all labels,7.1021039651154805,6.055500311180728
+all | bmi+uth | ridge5 | train: all labels,7.329956781498889,6.729097454907084
++-120d | bmi+uth | ridge5 | train: all labels,7.368594027691007,6.78108387682179
++-120d | bmi+uth | ridge1 | train: CPET labels only,7.444138591806628,6.641502257697318
++-60d | bmi+uth | ridge5 | train: all labels,7.445137589911321,6.859368280011458
++-60d | bmi+uth | ridge1 | train: CPET labels only,7.453711371664409,6.643389538396332
+all | uth formula input | ols | train: CPET labels only,7.4563841764455265,7.547229866776614
+all | uth formula input | ridge1 | train: CPET labels only,7.467831685912881,7.590067509092838
+all | bmi+uth | ridge1 | train: CPET labels only,7.482035996799008,6.680166447638585
+all | uth formula input | ridge5 | train: CPET labels only,7.55887418884754,7.79123036298062
++-60d | bmi+uth | ols | train: CPET labels only,7.590863067403838,6.733363471665696
+all | bmi+uth | ridge1 | train: all labels,7.593194861774001,6.738903922924334
++-120d | bmi+uth | ridge1 | train: all labels,7.597971272111378,6.780829034738419
++-120d | bmi+uth | ols | train: CPET labels only,7.611373355471298,6.758701201667526
++-120d | ramp+bmi+slope+hr_rest | gpr | train: CPET labels only,7.63897056424063,6.6306356809432945
++-60d | bmi+uth | ridge1 | train: all labels,7.660956665002596,6.867290842940797
+all | bmi+uth | ols | train: CPET labels only,7.670679903014774,6.812126120402247
++-120d | uth formula input | ridge5 | train: CPET labels only,7.6766910536202335,8.033122340222091
++-120d | bmi+uth | ols | train: all labels,7.684564345021683,6.780676559016376
++-120d | uth formula input | ridge1 | train: CPET labels only,7.69120288081738,7.983762017711105
++-120d | uth formula input | ols | train: CPET labels only,7.6962465255431045,7.968223176780464
+all | uth formula input | ols | train: all labels,7.701278083388646,7.83350421118724
+all | uth formula input | ridge1 | train: all labels,7.716606575036304,7.877775709827459
+all | bmi+uth | ols | train: all labels,7.7364269725893,6.792070301599664
++-60d | bmi+uth | ols | train: all labels,7.738244577496405,6.869105400071378
+all | uth formula input | ridge5 | train: all labels,7.763154262106068,8.014241976011322
++-120d | uth formula input | ols | train: all labels,7.8126389584566365,8.082131932720108
++-120d | uth formula input | ridge1 | train: all labels,7.821734001665825,8.111992749618533
++-120d | uth formula input | ridge5 | train: all labels,7.849232448444754,8.204601687190214
++-60d | uth formula input | ols | train: CPET labels only,8.082150979259604,8.525731506705666
++-60d | uth formula input | ridge1 | train: CPET labels only,8.083700643259107,8.522011713362607
++-60d | uth formula input | ridge5 | train: CPET labels only,8.08996862532426,8.512340072769632
++-60d | uth formula input | ols | train: all labels,8.189749570229614,8.644667204126323
++-60d | uth formula input | ridge1 | train: all labels,8.191918476771564,8.643202941868115
++-60d | uth formula input | ridge5 | train: all labels,8.198839795046297,8.6390059228711

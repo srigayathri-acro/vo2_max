@@ -1,0 +1,16 @@
+athlete,session_type,cpet_file,cpet_test_date,wearable_first,wearable_last,sessions_used,days_between_cpet_and_wearable,hours_used,vo2max_results_sheet,vo2max_rolling_30s,rer_peak,flags
+Nirmal Kumar,free_training,100 m Nirmal Kumar 20250131 CPET BxB_20250326102650 (1).xlsm,31-01-2025,2025-02-06 16:24,2025-03-28 18:25,24,6.1,46.75,61.5,66.3,1.16,
+Surendhar G,free_training,110M Surendhar G 20250303 CPET BxB_20250326103356 (1).xlsx,03-03-2025,2025-03-07 05:59,2025-04-14 17:54,38,3.7,66.31,58.9,59.0,1.17,
+Manoj Kumar S,free_training,"200,400m Manoj Kumar.xlsx",19-06-2025,2025-05-31 06:17,2025-06-30 18:10,34,0.0,62.87,59.6,61.3,1.24,
+Niruba,free_training,"200,400m Niruba 20250219 CPET BxB_20250923145655.xlsx",19-02-2025,2025-02-21 16:21,2025-04-01 18:28,24,2.2,47.02,56.0,56.2,1.09,RER<1.10 (maybe not maximal)
+Pragadeesh SK,free_training,"200,400m Pragadeesh SK Excel File 2 (1).xlsx",19-02-2025,2025-02-04 16:31,2025-03-04 10:01,16,0.0,34.2,57.3,58.2,1.23,
+Gokul V,free_training,200m Gokul V @2.xlsm,22-05-2025,2025-05-02 07:42,2025-06-30 19:25,66,0.0,97.7,49.0,51.0,1.12,CPET shorter than 12 min
+Akash Raj,free_training,400 m Akash Raj 20250624 CPET BxB_20250923151619.xlsx,24-06-2025,2025-06-30 05:13,2025-07-30 08:07,26,5.7,51.64,57.0,57.7,1.13,
+Rahul Balaji,free_training,400m Rahul Balaji Excel file (1).xlsx,24-06-2025,2025-06-26 07:13,2025-07-30 07:31,29,1.8,57.47,56.6,57.0,1.16,
+Vasan C,free_training,400m Vasan C Excel file (1).xlsx,19-06-2025,2025-03-03 06:18,2025-03-31 08:50,30,80.2,51.79,54.2,55.2,1.3,wearable 80 d away from CPET date
+Ajay D,free_training,D Ajay 20250303 CPET BxB_20250519152435 (2).xlsx,03-03-2025,2025-03-07 05:56,2025-03-31 19:32,31,3.7,54.06,59.4,60.2,1.18,
+Sarabeshwar L,free_training,L Sarabeshwar 20250125 CPET BxB_20250923145205.xlsm,25-01-2025,2025-01-20 07:50,2025-02-28 18:33,44,0.0,73.04,50.6,51.9,1.23,
+Yesh,ramp_test,acro_enhance Yesh 20260507 CPET BxB_20261119094249.xlsx,07-05-2026,2026-05-07 12:09,2026-05-07 12:40,1,0.0,0.51,38.3,39.0,1.05,RER<1.10 (maybe not maximal)
+Ganesh,ramp_test,ACRO_Enhance Ganesh 20260507 CPET BxB_20261119094230.xlsx,07-05-2026,2026-05-07 12:54,2026-05-07 13:14,2,0.0,0.3,44.4,45.4,1.26,
+Abhisek,ramp_test,Acro_enhance Abhisek 20260507 CPET BxB_20261119094158.xlsx,07-05-2026,2026-05-07 14:09,2026-05-07 14:28,1,0.0,0.31,44.6,45.5,1.24,
+Karthikrishna,ramp_test,Acro_Enchance Karthikrishna 20260507 CPET BxB_20261119093635.xlsx,07-05-2026,2026-05-07 13:29,2026-05-07 13:53,1,0.0,0.39,26.2,26.8,1.42,VO2max < 30 (check test)

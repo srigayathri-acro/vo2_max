@@ -1,0 +1,29 @@
+train tests: 67 | holdout tests: 8
+rows train=42487 holdout=11308  (34s)
+CV done VO2_HR (89s)
+CV done VO2_HR+Resp (152s)
+CV done VO2_HR+ONOFF (319s)
+/usr/local/lib/python3.12/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:785: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (300) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/usr/local/lib/python3.12/dist-packages/sklearn/neural_network/_multilayer_perceptron.py:785: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (300) reached and the optimization hasn't converged yet.
+  warnings.warn(
+CV done VO2_HR+Resp+ONOFF (551s)
+
+=== Subject-grouped CV (Table 2 analogue) ===
+                        MAE   RMSE   bias     R2  pct_error      r  accuracy_gain_vs_HR_only_%
+VO2_HR                3.893  5.356  0.092  0.838     13.040  0.916                       0.000
+VO2_HR+Resp           3.816  5.294  0.039  0.842     12.782  0.919                       1.978
+VO2_HR+ONOFF          3.210  4.364  0.179  0.893     10.750  0.946                      17.559
+VO2_HR+Resp+ONOFF     3.037  4.152  0.081  0.903     10.172  0.951                      21.993
+Linear HR (Londeree)  4.518  5.755 -2.143  0.813     15.134  0.917                     -16.057
+
+=== Hold-out test (unseen athletes, 400 m) ===
+                        MAE   RMSE   bias     R2  pct_error      r  accuracy_gain_vs_HR_only_%
+VO2_HR                5.216  6.803  1.663  0.843     14.524  0.924                       0.000
+VO2_HR+Resp           4.915  6.752  2.713  0.846     13.686  0.933                       5.773
+VO2_HR+ONOFF          4.431  6.021  1.988  0.877     12.338  0.944                      15.054
+VO2_HR+Resp+ONOFF     4.806  6.425  2.781  0.860     13.381  0.942                       7.875
+Linear HR (Londeree)  5.371  6.584 -1.258  0.853     14.954  0.927                      -2.958
+
+models -> /home/claude/firstbeat_vo2/models/vo2_models.joblib | total 670s
+done

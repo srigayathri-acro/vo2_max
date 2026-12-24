@@ -1,0 +1,22 @@
+athlete,type,label,vo2max,data_used,hours,slope,bmi,pred_loao_final_setup,pred_nested,nested_choice,pred_final_model_fit,diff
+Yesh,ramp_test,cpet,38.3,all,0.506,0.134,24.683,37.732,37.732,+-120 d | bmi+slope,37.858,-0.568
+Ganesh,ramp_test,cpet,44.4,all,0.303,0.113,23.97,41.718,41.718,+-120 d | bmi+slope,42.082,-2.682
+Abhisek,ramp_test,cpet,44.6,all,0.306,0.107,19.469,48.918,48.918,+-120 d | bmi+slope,47.859,4.318
+Karthikrishna,ramp_test,cpet,26.2,all,0.386,0.179,27.636,28.711,28.711,+-120 d | bmi+slope,27.331,2.511
+Nirmal Kumar,free_training,cpet,61.5,+-120 d,46.75,0.036,17.452,61.889,61.889,+-120 d | bmi+slope,61.821,0.389
+Surendhar G,free_training,cpet,58.9,+-120 d,66.308,0.034,21.79,57.455,57.455,+-120 d | bmi+slope,57.607,-1.445
+Manoj Kumar S,free_training,cpet,59.6,+-120 d,388.189,0.06,19.401,55.34,54.004,+-60 d | bmi+slope,55.715,-5.596
+Niruba,free_training,cpet,56.0,+-120 d,47.017,0.034,23.139,56.145,56.145,+-120 d | bmi+slope,56.121,0.145
+Pragadeesh SK,free_training,cpet,57.3,+-120 d,34.203,0.068,19.864,53.61,53.61,+-120 d | bmi+slope,53.907,-3.69
+Gokul V,free_training,cpet,49.0,+-120 d,375.772,0.054,23.809,52.684,52.684,+-120 d | bmi+slope,52.183,3.684
+Akash Raj,free_training,cpet,57.0,+-120 d,120.092,0.037,22.243,56.573,56.573,+-120 d | bmi+slope,56.62,-0.427
+Rahul Balaji,free_training,cpet,56.6,+-120 d,57.472,0.053,21.363,54.738,54.738,+-120 d | bmi+slope,54.838,-1.862
+Vasan C,free_training,cpet,67.2,+-120 d,51.792,0.05,20.375,55.647,55.647,+-120 d | bmi+slope,56.325,-11.553
+Ajay D,free_training,cpet,59.4,+-120 d,200.45,0.031,22.053,57.636,57.636,+-120 d | bmi+slope,57.858,-1.764
+Sarabeshwar L,free_training,cpet,50.6,+-120 d,209.433,0.061,22.68,52.192,52.192,+-120 d | bmi+slope,52.084,1.592
+Vignesh V,free_training,cpet,56.3,closest 15 h,15.0,0.037,21.949,56.889,56.889,+-120 d | bmi+slope,56.831,0.589
+Sri Ashwath,free_training,cpet,66.7,closest 15 h,15.0,0.057,19.503,55.138,55.138,+-120 d | bmi+slope,56.076,-11.562
+Gokul Krishna,free_training,labels.csv,47.1,all,327.85,0.055,20.679,55.702,55.702,+-120 d | bmi+slope,55.245,8.602
+Jayaraman T,free_training,labels.csv,58.8,all,454.197,0.064,20.378,53.78,53.78,+-120 d | bmi+slope,54.08,-5.02
+Mithra M R,free_training,labels.csv,50.0,all,272.089,0.053,16.228,64.716,64.716,+-120 d | bmi+slope,60.162,14.716
+Yuvan Shravan S,free_training,labels.csv,42.2,all,34.128,0.047,22.093,56.177,56.177,+-120 d | bmi+slope,55.097,13.977

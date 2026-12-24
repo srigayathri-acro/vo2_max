@@ -1,0 +1,33 @@
+{
+  "setup": "+-120 d | bmi+slope",
+  "equation": "VO2max = 85.975 -1.0436 x bmi -166.3745 x slope",
+  "features": [
+    "bmi",
+    "slope"
+  ],
+  "trained_on": [
+    "Yesh",
+    "Ganesh",
+    "Abhisek",
+    "Karthikrishna",
+    "Nirmal Kumar",
+    "Surendhar G",
+    "Manoj Kumar S",
+    "Niruba",
+    "Pragadeesh SK",
+    "Gokul V",
+    "Akash Raj",
+    "Rahul Balaji",
+    "Vasan C",
+    "Ajay D",
+    "Sarabeshwar L",
+    "Vignesh V",
+    "Sri Ashwath",
+    "Gokul Krishna",
+    "Jayaraman T",
+    "Mithra M R",
+    "Yuvan Shravan S"
+  ],
+  "nested_MAE": 4.604345764235113,
+  "nested_within5_pct": 66.66666666666666
+}

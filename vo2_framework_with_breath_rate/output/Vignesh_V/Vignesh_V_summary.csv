@@ -1,0 +1,2 @@
+athlete,sport,n_sessions,hours_recorded,vo2max_est_ml_kg_min,vo2max_low,vo2max_high,vo2max_raw_curve_based,hr_max_used,peak_vo2_30s_ml_kg_min,mean_vo2_ml_kg_min,share_rest,share_moving,share_sprint,sprint_minutes,model_layer,rms_edges_rest_moving_sprint
+Vignesh V,sprint,52,102.92,57.7,51.4,63.9,56.6,186.7,57.9,24.8,0.469,0.454,0.077,472.9,HR (lab-trained) + RMS state,"[34, 198]"

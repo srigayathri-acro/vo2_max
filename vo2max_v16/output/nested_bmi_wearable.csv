@@ -1,0 +1,14 @@
+athlete,actual,pred,choice
+Nirmal Kumar,61.5,71.61909991351202,bmi+slope | huber | train free
+Surendhar G,58.9,54.81578676845559,bmi+hr_rest+hr_p50 | huber | train free
+Manoj Kumar S,59.6,69.56904478029998,bmi+hr_rest+hr_p50 | ols | train free
+Niruba,56.0,55.07825291065598,bmi+slope | huber | train free
+Pragadeesh SK,57.3,58.363429763999946,bmi+slope_norm_w | ols | train free+ramp
+Gokul V,49.0,56.40338886144876,bmi+hr_at_300 | huber | train free
+Akash Raj,57.0,57.1515174513986,bmi+slope | huber | train free
+Rahul Balaji,56.6,55.30163444419705,bmi+slope_norm_w | huber | train free
+Vasan C,67.2,58.78464675841217,bmi+slope_norm_w | ols | train free+ramp
+Ajay D,59.4,58.15568664457871,bmi+slope | huber | train free+ramp
+Sarabeshwar L,50.6,52.93557464998026,bmi+slope | huber | train free+ramp
+Vignesh V,56.3,57.877981343817034,bmi+slope | huber | train free+ramp
+Sri Ashwath,66.7,57.365347437530474,bmi+slope_norm_w | ols | train free+ramp

@@ -1,0 +1,2 @@
+athlete,sport,n_sessions,hours_recorded,vo2max_est_ml_kg_min,vo2max_low,vo2max_high,vo2max_raw_curve_based,hr_max_used,peak_vo2_30s_ml_kg_min,mean_vo2_ml_kg_min,share_rest,share_moving,share_sprint,sprint_minutes,model_layer,rms_edges_rest_moving_sprint
+Sarabeshwar L,sprint,313,566.08,49.7,43.4,55.9,48.2,195.5,48.8,18.4,0.187,0.334,0.477,16193.6,HR (lab-trained) + RMS state,"[3, 29]"

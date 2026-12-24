@@ -1,0 +1,118 @@
+athlete,session_type,actual,pred,feats,err,model
+Yesh,ramp_test,38.3,50.3,,12.0,mean_all
+Ganesh,ramp_test,44.4,49.5375,,5.137500000000003,mean_all
+Abhisek,ramp_test,44.6,49.512499999999996,,4.912499999999994,mean_all
+Karthikrishna,ramp_test,26.2,51.8125,,25.6125,mean_all
+Nirmal Kumar,free_training,61.5,47.4,,-14.100000000000001,mean_all
+Surendhar G,free_training,58.9,47.725,,-11.174999999999997,mean_all
+Manoj Kumar S,free_training,59.6,47.6375,,-11.962499999999999,mean_all
+Rahul Balaji,free_training,56.6,48.0125,,-8.587499999999999,mean_all
+Sarabeshwar L,free_training,50.6,48.7625,,-1.8374999999999986,mean_all
+Yesh,ramp_test,38.3,38.4,ramp,0.10000000000000142,mean_same_session_type
+Ganesh,ramp_test,44.4,36.36666666666667,ramp,-8.033333333333331,mean_same_session_type
+Abhisek,ramp_test,44.6,36.3,ramp,-8.300000000000004,mean_same_session_type
+Karthikrishna,ramp_test,26.2,42.43333333333333,ramp,16.23333333333333,mean_same_session_type
+Nirmal Kumar,free_training,61.5,56.425,ramp,-5.075000000000003,mean_same_session_type
+Surendhar G,free_training,58.9,57.074999999999996,ramp,-1.8250000000000028,mean_same_session_type
+Manoj Kumar S,free_training,59.6,56.9,ramp,-2.700000000000003,mean_same_session_type
+Rahul Balaji,free_training,56.6,57.65,ramp,1.0499999999999972,mean_same_session_type
+Sarabeshwar L,free_training,50.6,59.15,ramp,8.549999999999997,mean_same_session_type
+Yesh,ramp_test,38.3,38.56956947443355,slope,0.2695694744335526,eq_slope
+Ganesh,ramp_test,44.4,43.158983503876854,slope,-1.2410164961231445,eq_slope
+Abhisek,ramp_test,44.6,44.866134803923366,slope,0.2661348039233644,eq_slope
+Karthikrishna,ramp_test,26.2,30.52168288895038,slope,4.321682888950381,eq_slope
+Nirmal Kumar,free_training,61.5,61.19284452199686,slope,-0.30715547800313914,eq_slope
+Surendhar G,free_training,58.9,62.75843356687841,slope,3.8584335668784107,eq_slope
+Manoj Kumar S,free_training,59.6,50.22803037390179,slope,-9.371969626098213,eq_slope
+Rahul Balaji,free_training,56.6,57.39265391208923,slope,0.7926539120892286,eq_slope
+Sarabeshwar L,free_training,50.6,54.878506387172514,slope,4.278506387172513,eq_slope
+Yesh,ramp_test,38.3,45.55632563432274,pulse,7.256325634322742,eq_pulse
+Ganesh,ramp_test,44.4,39.17191953972263,pulse,-5.2280804602773685,eq_pulse
+Abhisek,ramp_test,44.6,37.828355190917236,pulse,-6.7716448090827654,eq_pulse
+Karthikrishna,ramp_test,26.2,55.26522941955001,pulse,29.06522941955001,eq_pulse
+Nirmal Kumar,free_training,61.5,51.289970672522486,pulse,-10.210029327477514,eq_pulse
+Surendhar G,free_training,58.9,51.23701524865126,pulse,-7.662984751348738,eq_pulse
+Manoj Kumar S,free_training,59.6,51.02600137975511,pulse,-8.573998620244893,eq_pulse
+Rahul Balaji,free_training,56.6,52.18628060733417,pulse,-4.413719392665833,eq_pulse
+Sarabeshwar L,free_training,50.6,52.92348889167981,pulse,2.3234888916798084,eq_pulse
+Yesh,ramp_test,38.3,44.81169745570404,rms_hrr,6.511697455704045,eq_rms_hrr
+Ganesh,ramp_test,44.4,41.742562235247185,rms_hrr,-2.657437764752814,eq_rms_hrr
+Abhisek,ramp_test,44.6,34.7551241284677,rms_hrr,-9.844875871532302,eq_rms_hrr
+Karthikrishna,ramp_test,26.2,55.111714016387594,rms_hrr,28.911714016387595,eq_rms_hrr
+Nirmal Kumar,free_training,61.5,51.18450301742859,rms_hrr,-10.31549698257141,eq_rms_hrr
+Surendhar G,free_training,58.9,51.65875764317454,rms_hrr,-7.24124235682546,eq_rms_hrr
+Manoj Kumar S,free_training,59.6,51.347892909843594,rms_hrr,-8.252107090156407,eq_rms_hrr
+Rahul Balaji,free_training,56.6,52.13332594145234,rms_hrr,-4.46667405854766,eq_rms_hrr
+Sarabeshwar L,free_training,50.6,53.07871159402724,rms_hrr,2.4787115940272386,eq_rms_hrr
+Yesh,ramp_test,38.3,47.782439600318014,uth,9.482439600318017,eq_uth
+Ganesh,ramp_test,44.4,43.99517614792602,uth,-0.4048238520739815,eq_uth
+Abhisek,ramp_test,44.6,51.911384334794825,uth,7.311384334794823,eq_uth
+Karthikrishna,ramp_test,26.2,52.927208728672525,uth,26.727208728672526,eq_uth
+Nirmal Kumar,free_training,61.5,49.08242691698514,uth,-12.417573083014858,eq_uth
+Surendhar G,free_training,58.9,46.9150191649524,uth,-11.984980835047601,eq_uth
+Manoj Kumar S,free_training,59.6,44.31064705978713,uth,-15.289352940212872,eq_uth
+Rahul Balaji,free_training,56.6,51.523275733903894,uth,-5.076724266096107,eq_uth
+Sarabeshwar L,free_training,50.6,45.95181942090495,uth,-4.6481805790950546,eq_uth
+Yesh,ramp_test,38.3,38.70113308451698,"slope,pulse",0.40113308451698515,eq_slope_pulse
+Ganesh,ramp_test,44.4,43.04848732784593,"slope,pulse",-1.3515126721540653,eq_slope_pulse
+Abhisek,ramp_test,44.6,45.47354229608849,"slope,pulse",0.8735422960884875,eq_slope_pulse
+Karthikrishna,ramp_test,26.2,37.26303721404803,"slope,pulse",11.063037214048034,eq_slope_pulse
+Nirmal Kumar,free_training,61.5,61.12470458373217,"slope,pulse",-0.37529541626783214,eq_slope_pulse
+Surendhar G,free_training,58.9,62.74166240595434,"slope,pulse",3.841662405954338,eq_slope_pulse
+Manoj Kumar S,free_training,59.6,49.574721164592255,"slope,pulse",-10.025278835407747,eq_slope_pulse
+Rahul Balaji,free_training,56.6,57.32577742589966,"slope,pulse",0.7257774258996577,eq_slope_pulse
+Sarabeshwar L,free_training,50.6,54.93618899893874,"slope,pulse",4.336188998938738,eq_slope_pulse
+Yesh,ramp_test,38.3,40.716145833333165,"slope,hr_rest,hr_max,pulse,rms_hrr",2.416145833333168,et_hr_rms_only
+Ganesh,ramp_test,44.4,43.2638062500001,"slope,hr_rest,hr_max,pulse,rms_hrr",-1.1361937499998973,et_hr_rms_only
+Abhisek,ramp_test,44.6,39.520812499999884,"slope,hr_rest,hr_max,pulse,rms_hrr",-5.079187500000117,et_hr_rms_only
+Karthikrishna,ramp_test,26.2,50.621362499999925,"slope,hr_rest,hr_max,pulse,rms_hrr",24.421362499999926,et_hr_rms_only
+Nirmal Kumar,free_training,61.5,54.40998749999986,"slope,hr_rest,hr_max,pulse,rms_hrr",-7.090012500000142,et_hr_rms_only
+Surendhar G,free_training,58.9,56.81772499999981,"slope,hr_rest,hr_max,pulse,rms_hrr",-2.0822750000001875,et_hr_rms_only
+Manoj Kumar S,free_training,59.6,52.08785000000001,"slope,hr_rest,hr_max,pulse,rms_hrr",-7.512149999999991,et_hr_rms_only
+Rahul Balaji,free_training,56.6,55.28641250000009,"slope,hr_rest,hr_max,pulse,rms_hrr",-1.3135874999999118,et_hr_rms_only
+Sarabeshwar L,free_training,50.6,54.07837916666663,"slope,hr_rest,hr_max,pulse,rms_hrr",3.4783791666666275,et_hr_rms_only
+Yesh,ramp_test,38.3,41.223781305292945,bmi,2.923781305292948,eq_bmi
+Ganesh,ramp_test,44.4,42.608316082408834,bmi,-1.7916839175911647,eq_bmi
+Abhisek,ramp_test,44.6,60.199084416720126,bmi,15.599084416720125,eq_bmi
+Karthikrishna,ramp_test,26.2,36.677304156068956,bmi,10.477304156068957,eq_bmi
+Nirmal Kumar,free_training,61.5,64.75288870506557,bmi,3.2528887050655726,eq_bmi
+Surendhar G,free_training,58.9,48.637728521252555,bmi,-10.262271478747444,eq_bmi
+Manoj Kumar S,free_training,59.6,56.77410345044214,bmi,-2.8258965495578607,eq_bmi
+Rahul Balaji,free_training,56.6,50.41176184780011,bmi,-6.188238152199894,eq_bmi
+Sarabeshwar L,free_training,50.6,46.49491183526375,bmi,-4.105088164736252,eq_bmi
+Yesh,ramp_test,38.3,38.01354690241834,"bmi,slope",-0.2864530975816564,eq_bmi_slope
+Ganesh,ramp_test,44.4,42.25496805873416,"bmi,slope",-2.1450319412658416,eq_bmi_slope
+Abhisek,ramp_test,44.6,51.90818032452908,"bmi,slope",7.308180324529076,eq_bmi_slope
+Karthikrishna,ramp_test,26.2,28.05644954560372,"bmi,slope",1.85644954560372,eq_bmi_slope
+Nirmal Kumar,free_training,61.5,64.41036717753111,"bmi,slope",2.910367177531114,eq_bmi_slope
+Surendhar G,free_training,58.9,59.5496109613034,"bmi,slope",0.6496109613034022,eq_bmi_slope
+Manoj Kumar S,free_training,59.6,51.3732630485992,"bmi,slope",-8.226736951400802,eq_bmi_slope
+Rahul Balaji,free_training,56.6,56.06496283644755,"bmi,slope",-0.5350371635524525,eq_bmi_slope
+Sarabeshwar L,free_training,50.6,53.094701286114024,"bmi,slope",2.4947012861140223,eq_bmi_slope
+Yesh,ramp_test,38.3,37.45352903509499,"bmi,pulse",-0.8464709649050093,eq_bmi_pulse
+Ganesh,ramp_test,44.4,33.54228232061605,"bmi,pulse",-10.857717679383946,eq_bmi_pulse
+Abhisek,ramp_test,44.6,58.68186856451999,"bmi,pulse",14.081868564519986,eq_bmi_pulse
+Karthikrishna,ramp_test,26.2,45.42484852742059,"bmi,pulse",19.224848527420594,eq_bmi_pulse
+Nirmal Kumar,free_training,61.5,68.4143703101073,"bmi,pulse",6.9143703101073015,eq_bmi_pulse
+Surendhar G,free_training,58.9,50.89498035858209,"bmi,pulse",-8.00501964141791,eq_bmi_pulse
+Manoj Kumar S,free_training,59.6,59.08467295441023,"bmi,pulse",-0.5153270455897712,eq_bmi_pulse
+Rahul Balaji,free_training,56.6,53.195400618210215,"bmi,pulse",-3.4045993817897866,eq_bmi_pulse
+Sarabeshwar L,free_training,50.6,49.40190521114995,"bmi,pulse",-1.1980947888500495,eq_bmi_pulse
+Yesh,ramp_test,38.3,39.35851666666645,"slope,hr_rest,hr_max,pulse,rms_hrr,bmi",1.0585166666664563,et_hr_rms_anthro
+Ganesh,ramp_test,44.4,40.815354166666786,"slope,hr_rest,hr_max,pulse,rms_hrr,bmi",-3.5846458333332123,et_hr_rms_anthro
+Abhisek,ramp_test,44.6,44.14868333333317,"slope,hr_rest,hr_max,pulse,rms_hrr,bmi",-0.451316666666834,et_hr_rms_anthro
+Karthikrishna,ramp_test,26.2,50.124637499999935,"slope,hr_rest,hr_max,pulse,rms_hrr,bmi",23.924637499999935,et_hr_rms_anthro
+Nirmal Kumar,free_training,61.5,54.90553333333323,"slope,hr_rest,hr_max,pulse,rms_hrr,bmi",-6.594466666666769,et_hr_rms_anthro
+Surendhar G,free_training,58.9,56.237483333333095,"slope,hr_rest,hr_max,pulse,rms_hrr,bmi",-2.662516666666903,et_hr_rms_anthro
+Manoj Kumar S,free_training,59.6,52.16722083333327,"slope,hr_rest,hr_max,pulse,rms_hrr,bmi",-7.432779166666734,et_hr_rms_anthro
+Rahul Balaji,free_training,56.6,54.783322916666705,"slope,hr_rest,hr_max,pulse,rms_hrr,bmi",-1.8166770833332961,et_hr_rms_anthro
+Sarabeshwar L,free_training,50.6,52.78622083333321,"slope,hr_rest,hr_max,pulse,rms_hrr,bmi",2.186220833333209,et_hr_rms_anthro
+Yesh,ramp_test,38.3,39.18436859030564,"slope,weight_kg",0.8843685903056411,eq_auto_nested
+Ganesh,ramp_test,44.4,43.027435336561574,"slope,weight_kg",-1.3725646634384248,eq_auto_nested
+Abhisek,ramp_test,44.6,44.59622533744482,"pulse,ramp",-0.0037746625551804414,eq_auto_nested
+Karthikrishna,ramp_test,26.2,45.653800581331495,"height_cm,ramp",19.453800581331496,eq_auto_nested
+Nirmal Kumar,free_training,61.5,55.367830416753335,"pulse,ramp",-6.1321695832466645,eq_auto_nested
+Surendhar G,free_training,58.9,63.634217016169835,"uth,slope",4.734217016169836,eq_auto_nested
+Manoj Kumar S,free_training,59.6,48.415917095290666,"slope,ramp",-11.184082904709335,eq_auto_nested
+Rahul Balaji,free_training,56.6,57.11398108434994,"pulse,ramp",0.5139810843499362,eq_auto_nested
+Sarabeshwar L,free_training,50.6,59.56412809537183,"pulse,ramp",8.964128095371827,eq_auto_nested

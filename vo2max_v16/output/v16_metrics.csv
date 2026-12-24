@@ -1,0 +1,4 @@
+estimate,n,MAE,RMSD,bias,median_abs,max_abs,MAPE_pct,accuracy_pct,SD_diff,pearson_r,R2,spearman,CCC,LoA_low,LoA_high,within_2_pct,within_3_pct,within_5_pct
+"final model, leave-one-out",13.0,2.612,3.89,-0.67,1.28,8.87,4.281,95.719,3.989,0.641,0.392,0.934,0.589,-8.488,7.149,61.538,69.231,76.923
+fully nested shortlist (honest),13.0,2.785,4.243,-0.023,1.244,10.119,4.587,95.413,4.416,0.608,0.277,0.907,0.606,-8.679,8.632,61.538,69.231,76.923
+baseline: group mean,13.0,4.055,5.406,0.0,2.017,9.925,7.045,92.955,5.626,-1.0,-0.174,-1.0,-0.166,-11.028,11.028,46.154,61.538,69.231

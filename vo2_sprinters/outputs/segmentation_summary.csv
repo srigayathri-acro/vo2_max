@@ -1,0 +1,10 @@
+athlete,sessions,recorded_min,reliable_min,reliable_%,n_segments,median_segment_s,rms_ref,hr_max_obs
+Sarabeshwar L,10,999.4,3.4,0.3,8,18.0,83.3,161.8
+Gokul Krishna,18,1647.5,23.2,1.4,64,15.0,512.1,181.0
+Vignesh V,15,2016.7,43.6,2.2,91,12.0,274.5,175.6
+Nirmal Kumar,7,949.5,253.4,26.7,137,69.0,181.0,167.4
+Manoj Kumar S,10,989.4,43.0,4.3,55,12.0,280.4,167.1
+Ajay D,17,1350.6,83.5,6.2,115,24.0,782.4,182.5
+Akash Raj,13,900.8,41.8,4.6,70,15.0,433.6,176.5
+Mithra M R,13,969.8,301.2,31.1,106,52.5,916.3,186.2
+Yuvan Shravan S,15,2064.2,82.6,4.0,98,27.0,171.6,161.3

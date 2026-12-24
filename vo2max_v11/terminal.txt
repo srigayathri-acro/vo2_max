@@ -1,0 +1,57 @@
+(.venv) PS D:\VO2 estimation\vo2max_v11> python scripts/run_all.py
+15 athletes built.
+
+      athlete  session_type  hours_used  vo2max_results_sheet  rer_peak                             flags
+ Nirmal Kumar free_training       46.75                  61.5      1.16                                  
+  Surendhar G free_training       66.31                  58.9      1.17                                  
+Manoj Kumar S free_training       62.87                  59.6      1.24                                  
+       Niruba free_training       47.02                  56.0      1.09      RER<1.10 (maybe not maximal)
+Pragadeesh SK free_training       34.20                  57.3      1.23                                  
+      Gokul V free_training       97.70                  49.0      1.12          CPET shorter than 12 min
+    Akash Raj free_training       51.64                  57.0      1.13                                  
+ Rahul Balaji free_training       57.47                  56.6      1.16                                  
+      Vasan C free_training       51.79                  54.2      1.30 wearable 80 d away from CPET date
+       Ajay D free_training       54.06                  59.4      1.18                                  
+Sarabeshwar L free_training       73.04                  50.6      1.23                                  
+         Yesh     ramp_test        0.51                  38.3      1.05      RER<1.10 (maybe not maximal)
+       Ganesh     ramp_test        0.30                  44.4      1.26                                  
+      Abhisek     ramp_test        0.31                  44.6      1.24                                  
+Karthikrishna     ramp_test        0.39                  26.2      1.42          VO2max < 30 (check test)
+
+LOAO results (every number = unseen athlete):
+                 model  n   mae   rmse   bias  max_abs  pearson_r  within_2  within_3  within_5  mae_free_training  mae_ramp_test
+          eq_bmi_slope 15 2.472  3.176  0.157    7.364      0.941     0.467     0.800     0.867              2.397          2.679
+              eq_slope 15 2.870  3.835  0.197    9.779      0.913     0.467     0.667     0.867              3.210          1.934
+        eq_slope_pulse 15 3.466  4.936  0.587   12.830      0.855     0.400     0.667     0.800              3.278          3.982
+        eq_auto_nested 15 4.086  6.209  1.771   19.233      0.773     0.333     0.667     0.733              2.985          7.113
+      et_hr_rms_anthro 15 4.357  6.990  0.596   23.305      0.680     0.400     0.533     0.800              3.249          7.405
+mean_same_session_type 15 4.479  6.185 -0.000   16.233      0.759     0.333     0.467     0.600              3.138          8.167
+          eq_bmi_pulse 15 5.205  7.339  0.770   20.105      0.663     0.400     0.400     0.533              3.352         10.300
+        et_hr_rms_only 15 5.210  7.873  0.703   25.307      0.549     0.333     0.400     0.733              4.214          7.950
+                eq_bmi 15 5.771  7.524  0.582   16.638      0.608     0.267     0.333     0.533              4.230         10.009
+            eq_rms_hrr 15 6.216  8.874 -0.234   28.407      0.386     0.133     0.333     0.533              4.241         11.645
+              eq_pulse 15 6.243  8.865 -0.191   28.676      0.376     0.067     0.267     0.467              4.237         11.761
+                eq_uth 15 7.484  9.808 -0.128   27.758     -0.007     0.133     0.267     0.400              5.532         12.851
+              mean_all 15 8.049 10.049  0.000   27.186     -1.000     0.067     0.200     0.267              5.833         14.141
+
+Selected: eq_bmi_slope
+  VO2max = 90.034 -1.1721 x bmi -171.9161 x slope
+  LOAO MAE 2.47; 80% of unseen-athlete errors within +-3.0 mL/kg/min
+
+       athlete  session_type  actual  pred     feats  err
+ Nirmal Kumar free_training    61.5  64.3 bmi,slope  2.8
+  Surendhar G free_training    58.9  58.6 bmi,slope -0.3
+Manoj Kumar S free_training    59.6  52.2 bmi,slope -7.4
+       Niruba free_training    56.0  57.3 bmi,slope  1.3
+Pragadeesh SK free_training    57.3  54.7 bmi,slope -2.6
+      Gokul V free_training    49.0  51.2 bmi,slope  2.2
+    Akash Raj free_training    57.0  56.1 bmi,slope -0.9
+ Rahul Balaji free_training    56.6  55.8 bmi,slope -0.8
+      Vasan C free_training    54.2  57.8 bmi,slope  3.6
+       Ajay D free_training    59.4  56.7 bmi,slope -2.7
+Sarabeshwar L free_training    50.6  52.2 bmi,slope  1.6
+         Yesh     ramp_test    38.3  37.9 bmi,slope -0.4
+       Ganesh     ramp_test    44.4  42.1 bmi,slope -2.3
+      Abhisek     ramp_test    44.6  51.2 bmi,slope  6.6
+Karthikrishna     ramp_test    26.2  27.7 bmi,slope  1.5
+(.venv) PS D:\VO2 estimation\vo2max_v11> 

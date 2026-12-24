@@ -1,0 +1,21 @@
+athlete,vo2_range,session_type,label_source,selected_for_training,vo2max,bmi,slope,pred_model,pred_honest,diff,abs_diff,pct_diff,evaluation
+Yesh,low,ramp_test,cpet,True,38.3,24.683,0.134,38.51,38.57,0.27,0.27,0.704,training athlete - leave-one-out prediction
+Ganesh,low,ramp_test,cpet,True,44.4,23.97,0.113,43.336,43.159,-1.241,1.241,-2.795,training athlete - leave-one-out prediction
+Abhisek,low,ramp_test,cpet,True,44.6,19.469,0.107,44.832,44.866,0.266,0.266,0.597,training athlete - leave-one-out prediction
+Karthikrishna,low,ramp_test,cpet,True,26.2,27.636,0.179,28.187,30.522,4.322,4.322,16.495,training athlete - leave-one-out prediction
+Nirmal Kumar,high,free_training,cpet,True,61.5,17.452,0.036,61.273,61.193,-0.307,0.307,-0.499,training athlete - leave-one-out prediction
+Surendhar G,mid,free_training,cpet,True,58.9,21.79,0.034,61.707,62.758,3.858,3.858,6.551,training athlete - leave-one-out prediction
+Manoj Kumar S,mid,free_training,cpet,True,59.6,19.401,0.079,51.321,50.228,-9.372,9.372,-15.725,training athlete - leave-one-out prediction
+Niruba,mid,free_training,cpet,False,56.0,23.139,0.034,61.598,61.598,5.598,5.598,9.997,external test - never trained on
+Pragadeesh SK,mid,free_training,cpet,False,57.3,19.864,0.068,53.789,53.789,-3.511,3.511,-6.127,external test - never trained on
+Gokul V,mid,free_training,cpet,False,49.0,23.809,0.065,54.446,54.446,5.446,5.446,11.115,external test - never trained on
+Akash Raj,mid,free_training,cpet,False,57.0,22.243,0.045,59.069,59.069,2.069,2.069,3.629,external test - never trained on
+Rahul Balaji,mid,free_training,cpet,True,56.6,21.363,0.053,57.251,57.393,0.793,0.793,1.4,training athlete - leave-one-out prediction
+Vasan C,mid,free_training,cpet,False,54.2,20.375,0.05,57.881,57.881,3.681,3.681,6.792,external test - never trained on
+Ajay D,mid,free_training,cpet,False,59.4,22.053,0.042,59.926,59.926,0.526,0.526,0.886,external test - never trained on
+Sarabeshwar L,mid,free_training,cpet,True,50.6,22.68,0.066,54.283,54.879,4.279,4.279,8.456,training athlete - leave-one-out prediction
+Gokul Krishna,mid,free_training,table,False,47.1,20.679,0.055,56.825,56.825,9.725,9.725,20.647,external test - never trained on
+Vignesh V,mid,free_training,table,False,56.3,19.152,0.041,60.08,60.08,3.78,3.78,6.713,external test - never trained on
+Jayaraman T,mid,free_training,table,False,58.8,20.378,0.064,54.773,54.773,-4.027,4.027,-6.848,external test - never trained on
+Mithra M R,mid,free_training,table,False,50.0,16.228,0.053,57.201,57.201,7.201,7.201,14.403,external test - never trained on
+Yuvan Shravan S,low,free_training,table,False,42.2,22.093,0.047,58.666,58.666,16.466,16.466,39.02,external test - never trained on

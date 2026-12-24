@@ -1,0 +1,42 @@
+# VO2max v14 - accuracy push. All source data read-only from earlier folders.
+roots:
+  v11_wear: ../vo2max_v11/data/dataset/WEARABLE
+  v11_cpet: ../vo2max_v11/data/dataset/CPET
+  v12_cpet: ../vo2_v12/data
+  br_wear:  ../vo2_framework_with_breath_rate/data/sprint/wearable
+  br_cpet_train: ../vo2_framework_with_breath_rate/data/sprint/cpet_train
+  br_cpet_hold:  ../vo2_framework_with_breath_rate/data/sprint/holdout_400m
+paths: {output_dir: output, models_dir: models, logs_dir: logs, cache_dir: cache}
+
+# wear: list of [root, folder] - all sources are merged (duplicates removed).
+# label cpet: [root, file-name needle]; the CPET date is used to pick wearable data near the test.
+# label table: values from labels.csv (no CPET date known -> all wearable data used).
+pool:
+  - {name: Yesh,          type: ramp_test, shared_folder: true, wear: [[v11_wear, "Yesh_Ganesh_Abhisek_Karthikrishna"]], cpet: [v12_cpet, "Yesh"]}
+  - {name: Ganesh,        type: ramp_test, shared_folder: true, wear: [[v11_wear, "Yesh_Ganesh_Abhisek_Karthikrishna"]], cpet: [v12_cpet, "Ganesh"]}
+  - {name: Abhisek,       type: ramp_test, shared_folder: true, wear: [[v11_wear, "Yesh_Ganesh_Abhisek_Karthikrishna"]], cpet: [v12_cpet, "Abhisek"]}
+  - {name: Karthikrishna, type: ramp_test, shared_folder: true, wear: [[v11_wear, "Yesh_Ganesh_Abhisek_Karthikrishna"]], cpet: [v12_cpet, "Karthikrishna"]}
+  - {name: Nirmal Kumar,  type: free_training, wear: [[v11_wear, "Nirmal Kumar"], [br_wear, "Nirmal Kumar"]],   cpet: [v11_cpet, "Nirmal"]}
+  - {name: Surendhar G,   type: free_training, wear: [[v11_wear, "Surendhar G"]],                                cpet: [v11_cpet, "Surendhar"]}
+  - {name: Manoj Kumar S, type: free_training, wear: [[v11_wear, "Manoj kumar S"], [br_wear, "Manojkumar S"]],  cpet: [v11_cpet, "Manoj Kumar"]}
+  - {name: Niruba,        type: free_training, wear: [[v11_wear, "Niruba"]],                                     cpet: [v11_cpet, "Niruba"]}
+  - {name: Pragadeesh SK, type: free_training, wear: [[v11_wear, "Pragadeesh SK"], [br_wear, "Pragadesh sk"]],  cpet: [v11_cpet, "Pragadeesh"]}
+  - {name: Gokul V,       type: free_training, wear: [[v11_wear, "Gokul V"], [br_wear, "Gokul V"]],             cpet: [v11_cpet, "Gokul"]}
+  - {name: Akash Raj,     type: free_training, wear: [[v11_wear, "Akash Raj"], [br_wear, "Akash Raj"]],         cpet: [v11_cpet, "Akash Raj"]}
+  - {name: Rahul Balaji,  type: free_training, wear: [[v11_wear, "Rahul Balaji"], [br_wear, "Rahul Balaji"]],   cpet: [v11_cpet, "Rahul"]}
+  - {name: Vasan C,       type: free_training, wear: [[v11_wear, "Vasan C"]],                                    cpet: [br_cpet_hold, "Vasan C 20250311"]}   # March 2025 test = same month as wearable
+  - {name: Ajay D,        type: free_training, wear: [[v11_wear, "Ajay D"], [br_wear, "Ajay D"]],               cpet: [v11_cpet, "Ajay"]}
+  - {name: Sarabeshwar L, type: free_training, wear: [[v11_wear, "Sarabeshwar L"], [br_wear, "Sarabeshwar L"]], cpet: [v11_cpet, "Sarabeshwar"]}
+  - {name: Vignesh V,     type: free_training, wear: [[br_wear, "Vignesh V"]],                                   cpet: [br_cpet_train, "Vignesh M"]}       # labels.csv 56.3 = this CPET
+  - {name: Sri Ashwath,   type: free_training, wear: [[br_wear, "Sriaswath"]],                                   cpet: [br_cpet_train, "Sri Ashwath"]}
+  - {name: Gokul Krishna,   type: free_training, wear: [[br_wear, "Gokul Krishna"]],   table: {vo2max: 47.1, age: 21, sex: M, weight_kg: 67,   height_cm: 180}}
+  - {name: Jayaraman T,     type: free_training, wear: [[br_wear, "Jayaraman T"]],     table: {vo2max: 58.8, age: 22, sex: M, weight_kg: 67.5, height_cm: 182}}
+  - {name: Mithra M R,      type: free_training, wear: [[br_wear, "Mithra M R"]],      table: {vo2max: 50.0, age: 25, sex: F, weight_kg: 40,   height_cm: 157}}
+  - {name: Yuvan Shravan S, type: free_training, wear: [[br_wear, "Yuvan Shravan S"]], table: {vo2max: 42.2, age: 19, sex: M, weight_kg: 70,   height_cm: 178}}
+
+cpet: {sheet: Data, header_scan_rows: 12, vo2max_source: results_sheet, exclude_if_rer_below: null, timezone_offset_hours: 5.5}
+shared_session: {pad_s: 120}
+cleaning: {hr_min: 35, hr_max: 230, hr_jump_fraction: 0.20, hr_jump_max_gap_s: 10, rms_max: 10000}
+windowing: {window_s: 60, step_s: 10, max_interp_gap_s: 9, min_valid_fraction: 0.70}
+features: {hr_max_percentile: 99.5, hr_rest_percentile: 2, slope_rms_lo: 50, slope_rms_hi: 700, hrr_band: [0.5, 0.8]}
+model: {seed: 42, ridge_alpha: 0.000001, et_trees: 400, et_min_leaf: 2, within_ci: [2, 3, 5], interval_quantile: 0.8}

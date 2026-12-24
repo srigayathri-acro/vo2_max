@@ -1,0 +1,47 @@
+{
+  "run_at": "2026-11-23T11:58:32",
+  "runtime_s": 79.1,
+  "log_file": "D:\\VO2 estimation\\vo2_v12\\logs\\run_20261123_115713.log",
+  "selected_model": "eq_bmi_slope",
+  "equation": "VO2max = 69.133 +0.3758 x bmi -297.8173 x slope",
+  "features": [
+    "bmi",
+    "slope"
+  ],
+  "trained_on": [
+    "Yesh",
+    "Ganesh",
+    "Abhisek",
+    "Karthikrishna"
+  ],
+  "interval_halfwidth_80pct": 0.6931779432198932,
+  "loao_training_athletes": {
+    "model": "eq_bmi_slope",
+    "n": 4.0,
+    "mae": 0.4734480767036162,
+    "rmse": 0.6223380527721734,
+    "bias": -0.4099447237776177,
+    "max_abs": 1.1545817751656884,
+    "pearson_r": 0.9981269611387987,
+    "within_2": 1.0,
+    "within_3": 1.0,
+    "within_5": 1.0,
+    "mae_ramp_test": 0.4734480767036162
+  },
+  "external_test": {
+    "model": "eq_bmi_slope",
+    "equation": "VO2max = 69.133 +0.3758 x bmi -297.8173 x slope",
+    "n": 11.0,
+    "mae": 6.652359161295444,
+    "rmse": 7.2044875304427105,
+    "bias": 5.260364914696544,
+    "max_abs": 11.61403364968075,
+    "pearson_r": 0.28323932891100906,
+    "within_2": 0.09090909090909091,
+    "within_3": 0.09090909090909091,
+    "within_5": 0.2727272727272727,
+    "mae_free_training": 6.652359161295444
+  },
+  "train_fit_mae": 0.04425368919154682,
+  "n_extrapolated_feature_values": 13
+}

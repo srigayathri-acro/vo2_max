@@ -1,0 +1,2 @@
+athlete,sport,n_sessions,hours_recorded,vo2max_est_ml_kg_min,vo2max_low,vo2max_high,vo2max_raw_curve_based,hr_max_used,peak_vo2_30s_ml_kg_min,mean_vo2_ml_kg_min,share_rest,share_moving,share_sprint,sprint_minutes,model_layer,rms_edges_rest_moving_sprint
+Niranjan S,sprint,11,19.08,61.2,54.9,67.4,60.4,199.0,60.6,37.9,0.222,0.374,0.381,436.3,HR (lab-trained) + RMS state,"[21, 128]"

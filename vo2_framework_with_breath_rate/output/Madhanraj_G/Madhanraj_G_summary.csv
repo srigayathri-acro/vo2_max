@@ -1,0 +1,2 @@
+athlete,sport,n_sessions,hours_recorded,vo2max_est_ml_kg_min,vo2max_low,vo2max_high,vo2max_raw_curve_based,hr_max_used,peak_vo2_30s_ml_kg_min,mean_vo2_ml_kg_min,share_rest,share_moving,share_sprint,sprint_minutes,model_layer,rms_edges_rest_moving_sprint
+Madhanraj G,sprint,15,26.77,49.1,42.8,55.3,47.6,183.6,47.3,18.3,0.36,0.565,0.076,121.5,HR (lab-trained) + RMS state,"[7, 122]"

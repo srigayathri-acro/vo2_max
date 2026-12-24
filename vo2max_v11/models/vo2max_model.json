@@ -1,0 +1,27 @@
+{
+  "name": "eq_bmi_slope",
+  "feats": [
+    "bmi",
+    "slope"
+  ],
+  "equation": "VO2max = 90.034 -1.1721 x bmi -171.9161 x slope",
+  "interval_halfwidth": 2.951909816038775,
+  "loao_mae": 2.471982280778149,
+  "trained_on": [
+    "Nirmal Kumar",
+    "Surendhar G",
+    "Manoj Kumar S",
+    "Niruba",
+    "Pragadeesh SK",
+    "Gokul V",
+    "Akash Raj",
+    "Rahul Balaji",
+    "Vasan C",
+    "Ajay D",
+    "Sarabeshwar L",
+    "Yesh",
+    "Ganesh",
+    "Abhisek",
+    "Karthikrishna"
+  ]
+}

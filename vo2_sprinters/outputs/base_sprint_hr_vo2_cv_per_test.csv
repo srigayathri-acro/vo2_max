@@ -1,0 +1,12 @@
+file,athlete,lab_vo2max,measured_peak30,predicted_vo2max,vo2max_at_hrmax,curve_R2,curve_RMSE,curve_MAE,vo2max_abs_err,vo2max_pct_err,at_hrmax_abs_err
+100 m Nirmal Kumar 20250131 CPET BxB_20250326102650 (1).xlsm,Nirmal Kumar,61.5,64.83,58.12,,0.67,9.44,7.17,3.38,5.5,
+"100,200H Sri Ashwath 20250307 CPET BxB_20250326102734.xlsx",Sri Ashwath,66.7,69.35,61.13,,0.96,3.9,2.99,5.57,8.35,
+"100,200m Gaurav Kumar 20241210 CPET BxB_20250919114617.xlsx",Gaurav Kumar,43.9,56.9,51.83,,0.62,7.8,6.53,7.93,18.06,
+100m Vishaal Ramesh 20230817 CPET BxB_20250923152936.xlsx,Vishaal Ramesh,49.8,49.93,50.24,,0.55,8.36,7.06,0.44,0.89,
+110M Surendhar G 20250303 CPET BxB_20250326103356 (1).xlsx,Surendhar G,58.9,59.54,54.09,,0.9,5.12,4.45,4.81,8.17,
+"200,400m Manoj Kumar (1).xlsx",Manoj Kumar,59.6,61.26,50.59,,0.69,9.01,8.01,9.01,15.12,
+"200,400m Niruba 20250219 CPET BxB_20250923145655.xlsx",Niruba,56.0,56.15,52.33,,0.95,3.36,2.81,3.67,6.55,
+"200,400m Pragadeesh SK Excel File 2 (1).xlsx",Pragadeesh SK,57.3,58.28,55.21,,0.92,4.16,3.59,2.09,3.64,
+"200,400m Vignesh M 20250131 CPET BxB_20250326110745.xlsx",Vignesh M,56.3,57.96,56.59,,0.96,3.1,2.4,0.29,0.51,
+200m Gokul V 20250103 CPET BxB_20250924184055.xlsx,Gokul V,43.5,45.44,52.91,,0.67,5.67,5.09,9.41,21.63,
+200m Gokul V @2.xlsm,Gokul V,49.0,51.57,53.37,,0.84,5.25,4.76,4.37,8.91,

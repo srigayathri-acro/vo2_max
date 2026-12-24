@@ -1,0 +1,15 @@
+# Datasets (excluded by request)
+data/
+Data/
+dataset*/
+Dataset*/
+datasets/
+# Environments / caches
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+data.zip
+*/data.zip

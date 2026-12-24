@@ -1,0 +1,144 @@
+model,athlete,session_type,actual,pred,err
+mean_all,Nirmal Kumar,free_training,61.5,38.375,-23.125
+mean_all,Surendhar G,free_training,58.9,38.375,-20.525
+mean_all,Manoj Kumar S,free_training,59.6,38.375,-21.225
+mean_all,Niruba,free_training,56.0,38.375,-17.625
+mean_all,Pragadeesh SK,free_training,57.3,38.375,-18.925
+mean_all,Gokul V,free_training,49.0,38.375,-10.625
+mean_all,Akash Raj,free_training,57.0,38.375,-18.625
+mean_all,Rahul Balaji,free_training,56.6,38.375,-18.225
+mean_all,Vasan C,free_training,54.2,38.375,-15.825
+mean_all,Ajay D,free_training,59.4,38.375,-21.025
+mean_all,Sarabeshwar L,free_training,50.6,38.375,-12.225
+mean_same_session_type,Nirmal Kumar,free_training,61.5,38.375,-23.125
+mean_same_session_type,Surendhar G,free_training,58.9,38.375,-20.525
+mean_same_session_type,Manoj Kumar S,free_training,59.6,38.375,-21.225
+mean_same_session_type,Niruba,free_training,56.0,38.375,-17.625
+mean_same_session_type,Pragadeesh SK,free_training,57.3,38.375,-18.925
+mean_same_session_type,Gokul V,free_training,49.0,38.375,-10.625
+mean_same_session_type,Akash Raj,free_training,57.0,38.375,-18.625
+mean_same_session_type,Rahul Balaji,free_training,56.6,38.375,-18.225
+mean_same_session_type,Vasan C,free_training,54.2,38.375,-15.825
+mean_same_session_type,Ajay D,free_training,59.4,38.375,-21.025
+mean_same_session_type,Sarabeshwar L,free_training,50.6,38.375,-12.225
+eq_slope,Nirmal Kumar,free_training,61.5,64.184,2.684
+eq_slope,Surendhar G,free_training,58.9,64.681,5.781
+eq_slope,Manoj Kumar S,free_training,59.6,52.797,-6.803
+eq_slope,Niruba,free_training,56.0,64.556,8.556
+eq_slope,Pragadeesh SK,free_training,57.3,55.621,-1.679
+eq_slope,Gokul V,free_training,49.0,56.373,7.373
+eq_slope,Akash Raj,free_training,57.0,61.662,4.662
+eq_slope,Rahul Balaji,free_training,56.6,59.581,2.981
+eq_slope,Vasan C,free_training,54.2,60.303,6.103
+eq_slope,Ajay D,free_training,59.4,62.643,3.243
+eq_slope,Sarabeshwar L,free_training,50.6,56.186,5.586
+eq_pulse,Nirmal Kumar,free_training,61.5,22.771,-38.729
+eq_pulse,Surendhar G,free_training,58.9,24.02,-34.88
+eq_pulse,Manoj Kumar S,free_training,59.6,24.163,-35.437
+eq_pulse,Niruba,free_training,56.0,23.059,-32.941
+eq_pulse,Pragadeesh SK,free_training,57.3,21.94,-35.36
+eq_pulse,Gokul V,free_training,49.0,25.089,-23.911
+eq_pulse,Akash Raj,free_training,57.0,22.723,-34.277
+eq_pulse,Rahul Balaji,free_training,56.6,23.177,-33.423
+eq_pulse,Vasan C,free_training,54.2,31.21,-22.99
+eq_pulse,Ajay D,free_training,59.4,24.885,-34.515
+eq_pulse,Sarabeshwar L,free_training,50.6,23.951,-26.649
+eq_rms_hrr,Nirmal Kumar,free_training,61.5,23.694,-37.806
+eq_rms_hrr,Surendhar G,free_training,58.9,23.849,-35.051
+eq_rms_hrr,Manoj Kumar S,free_training,59.6,24.148,-35.452
+eq_rms_hrr,Niruba,free_training,56.0,23.301,-32.699
+eq_rms_hrr,Pragadeesh SK,free_training,57.3,22.763,-34.537
+eq_rms_hrr,Gokul V,free_training,49.0,24.519,-24.481
+eq_rms_hrr,Akash Raj,free_training,57.0,23.003,-33.997
+eq_rms_hrr,Rahul Balaji,free_training,56.6,23.869,-32.731
+eq_rms_hrr,Vasan C,free_training,54.2,30.68,-23.52
+eq_rms_hrr,Ajay D,free_training,59.4,24.622,-34.778
+eq_rms_hrr,Sarabeshwar L,free_training,50.6,24.275,-26.325
+eq_uth,Nirmal Kumar,free_training,61.5,31.325,-30.175
+eq_uth,Surendhar G,free_training,58.9,37.805,-21.095
+eq_uth,Manoj Kumar S,free_training,59.6,39.204,-20.396
+eq_uth,Niruba,free_training,56.0,39.421,-16.579
+eq_uth,Pragadeesh SK,free_training,57.3,37.155,-20.145
+eq_uth,Gokul V,free_training,49.0,36.09,-12.91
+eq_uth,Akash Raj,free_training,57.0,34.079,-22.921
+eq_uth,Rahul Balaji,free_training,56.6,33.792,-22.808
+eq_uth,Vasan C,free_training,54.2,37.372,-16.828
+eq_uth,Ajay D,free_training,59.4,34.597,-24.803
+eq_uth,Sarabeshwar L,free_training,50.6,39.237,-11.363
+eq_slope_pulse,Nirmal Kumar,free_training,61.5,33.889,-27.611
+eq_slope_pulse,Surendhar G,free_training,58.9,34.937,-23.963
+eq_slope_pulse,Manoj Kumar S,free_training,59.6,31.847,-27.753
+eq_slope_pulse,Niruba,free_training,56.0,34.2,-21.8
+eq_slope_pulse,Pragadeesh SK,free_training,57.3,30.979,-26.321
+eq_slope_pulse,Gokul V,free_training,49.0,33.486,-15.514
+eq_slope_pulse,Akash Raj,free_training,57.0,33.176,-23.824
+eq_slope_pulse,Rahul Balaji,free_training,56.6,32.949,-23.651
+eq_slope_pulse,Vasan C,free_training,54.2,39.025,-15.175
+eq_slope_pulse,Ajay D,free_training,59.4,35.023,-24.377
+eq_slope_pulse,Sarabeshwar L,free_training,50.6,32.603,-17.997
+et_hr_rms_only,Nirmal Kumar,free_training,61.5,38.231,-23.269
+et_hr_rms_only,Surendhar G,free_training,58.9,39.361,-19.539
+et_hr_rms_only,Manoj Kumar S,free_training,59.6,39.361,-20.239
+et_hr_rms_only,Niruba,free_training,56.0,39.361,-16.639
+et_hr_rms_only,Pragadeesh SK,free_training,57.3,38.366,-18.934
+et_hr_rms_only,Gokul V,free_training,49.0,39.361,-9.639
+et_hr_rms_only,Akash Raj,free_training,57.0,38.32,-18.68
+et_hr_rms_only,Rahul Balaji,free_training,56.6,38.231,-18.369
+et_hr_rms_only,Vasan C,free_training,54.2,39.168,-15.032
+et_hr_rms_only,Ajay D,free_training,59.4,38.766,-20.634
+et_hr_rms_only,Sarabeshwar L,free_training,50.6,39.361,-11.239
+eq_bmi,Nirmal Kumar,free_training,61.5,52.165,-9.335
+eq_bmi,Surendhar G,free_training,58.9,42.944,-15.956
+eq_bmi,Manoj Kumar S,free_training,59.6,48.023,-11.577
+eq_bmi,Niruba,free_training,56.0,40.078,-15.922
+eq_bmi,Pragadeesh SK,free_training,57.3,47.039,-10.261
+eq_bmi,Gokul V,free_training,49.0,38.654,-10.346
+eq_bmi,Akash Raj,free_training,57.0,41.982,-15.018
+eq_bmi,Rahul Balaji,free_training,56.6,43.852,-12.748
+eq_bmi,Vasan C,free_training,54.2,45.953,-8.247
+eq_bmi,Ajay D,free_training,59.4,42.386,-17.014
+eq_bmi,Sarabeshwar L,free_training,50.6,41.052,-9.548
+eq_bmi_slope,Nirmal Kumar,free_training,61.5,65.057,3.557
+eq_bmi_slope,Surendhar G,free_training,58.9,67.248,8.348
+eq_bmi_slope,Manoj Kumar S,free_training,59.6,52.942,-6.658
+eq_bmi_slope,Niruba,free_training,56.0,67.614,11.614
+eq_bmi_slope,Pragadeesh SK,free_training,57.3,56.302,-0.998
+eq_bmi_slope,Gokul V,free_training,49.0,58.633,9.633
+eq_bmi_slope,Akash Raj,free_training,57.0,64.012,7.012
+eq_bmi_slope,Rahul Balaji,free_training,56.6,61.334,4.734
+eq_bmi_slope,Vasan C,free_training,54.2,61.777,7.577
+eq_bmi_slope,Ajay D,free_training,59.4,65.048,5.648
+eq_bmi_slope,Sarabeshwar L,free_training,50.6,57.998,7.398
+eq_bmi_pulse,Nirmal Kumar,free_training,61.5,21.846,-39.654
+eq_bmi_pulse,Surendhar G,free_training,58.9,23.472,-35.428
+eq_bmi_pulse,Manoj Kumar S,free_training,59.6,23.429,-36.171
+eq_bmi_pulse,Niruba,free_training,56.0,22.594,-33.406
+eq_bmi_pulse,Pragadeesh SK,free_training,57.3,21.185,-36.115
+eq_bmi_pulse,Gokul V,free_training,49.0,24.73,-24.27
+eq_bmi_pulse,Akash Raj,free_training,57.0,22.177,-34.823
+eq_bmi_pulse,Rahul Balaji,free_training,56.6,22.574,-34.026
+eq_bmi_pulse,Vasan C,free_training,54.2,30.739,-23.461
+eq_bmi_pulse,Ajay D,free_training,59.4,24.381,-35.019
+eq_bmi_pulse,Sarabeshwar L,free_training,50.6,23.472,-27.128
+et_hr_rms_anthro,Nirmal Kumar,free_training,61.5,38.923,-22.577
+et_hr_rms_anthro,Surendhar G,free_training,58.9,39.771,-19.129
+et_hr_rms_anthro,Manoj Kumar S,free_training,59.6,39.771,-19.829
+et_hr_rms_anthro,Niruba,free_training,56.0,39.771,-16.229
+et_hr_rms_anthro,Pragadeesh SK,free_training,57.3,39.197,-18.103
+et_hr_rms_anthro,Gokul V,free_training,49.0,39.771,-9.229
+et_hr_rms_anthro,Akash Raj,free_training,57.0,38.997,-18.003
+et_hr_rms_anthro,Rahul Balaji,free_training,56.6,38.923,-17.677
+et_hr_rms_anthro,Vasan C,free_training,54.2,39.578,-14.622
+et_hr_rms_anthro,Ajay D,free_training,59.4,39.295,-20.105
+et_hr_rms_anthro,Sarabeshwar L,free_training,50.6,39.771,-10.829
+eq_auto_full,Nirmal Kumar,free_training,61.5,66.171,4.671
+eq_auto_full,Surendhar G,free_training,58.9,67.512,8.612
+eq_auto_full,Manoj Kumar S,free_training,59.6,54.73,-4.87
+eq_auto_full,Niruba,free_training,56.0,66.775,10.775
+eq_auto_full,Pragadeesh SK,free_training,57.3,56.222,-1.078
+eq_auto_full,Gokul V,free_training,49.0,59.56,10.56
+eq_auto_full,Akash Raj,free_training,57.0,64.235,7.235
+eq_auto_full,Rahul Balaji,free_training,56.6,61.194,4.594
+eq_auto_full,Vasan C,free_training,54.2,62.262,8.062
+eq_auto_full,Ajay D,free_training,59.4,65.626,6.226
+eq_auto_full,Sarabeshwar L,free_training,50.6,57.456,6.856

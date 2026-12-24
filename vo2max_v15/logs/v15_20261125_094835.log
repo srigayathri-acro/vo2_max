@@ -1,0 +1,62 @@
+2026-11-25 09:49:11,649 Top fixed setups (LOAO, optimistic because the best of 297 is picked):
+                                                             setup  MAE_all  MAE_cpet
+              +-120d | bmi+slope | huber | train: CPET labels only    4.145     2.639
+         all | bmi+slope+hr_rest | huber | train: CPET labels only    4.150     2.604
+      +-120d | bmi+slope+hr_rest | huber | train: CPET labels only    4.177     2.653
+               +-60d | bmi+slope | huber | train: CPET labels only    4.253     2.729
+               all | bmi+slope+hr_rest | huber | train: all labels    4.254     2.640
+    +-120d | bmi+slope+hr_ratio | ridge1 | train: CPET labels only    4.275     2.756
+             +-120d | bmi+slope | ridge1 | train: CPET labels only    4.309     2.874
+       +-60d | bmi+slope+hr_rest | huber | train: CPET labels only    4.360     2.843
+            +-120d | bmi+slope+hr_rest | huber | train: all labels    4.361     2.799
+              +-60d | bmi+slope | ridge1 | train: CPET labels only    4.373     2.932
+                 all | bmi+slope | huber | train: CPET labels only    4.379     2.970
+                +-120d | bmi+slope | ols | train: CPET labels only    4.422     2.987
+ +-60d | ramp+bmi+slope+hr_rest | ridge5 | train: CPET labels only    4.428     2.991
++-120d | ramp+bmi+slope+hr_rest | ridge5 | train: CPET labels only    4.451     3.022
+     +-60d | bmi+slope+hr_ratio | ridge1 | train: CPET labels only    4.454     2.974
+2026-11-25 09:49:12,504 nested Abhisek          -> +-60d | bmi+slope | ols | train: CPET labels only
+2026-11-25 09:49:13,807 nested Ajay D           -> +-120d | bmi+slope | ridge1 | train: CPET labels only
+2026-11-25 09:49:14,716 nested Akash Raj        -> +-120d | bmi+slope+hr_ratio | ridge1 | train: CPET labels only
+2026-11-25 09:49:15,531 nested Ganesh           -> +-60d | ramp+bmi+slope+hr_rest | ridge5 | train: CPET labels only
+2026-11-25 09:49:16,395 nested Gokul Krishna    -> +-120d | bmi+slope+hr_ratio | ridge1 | train: CPET labels only
+2026-11-25 09:49:17,669 nested Gokul V          -> +-120d | bmi+slope+hr_ratio | ridge1 | train: CPET labels only
+2026-11-25 09:49:18,695 nested Jayaraman T      -> +-120d | bmi+slope+hr_ratio | ridge1 | train: CPET labels only
+2026-11-25 09:49:19,641 nested Karthikrishna    -> +-60d | ramp+bmi+slope+hr_rest | ridge5 | train: CPET labels only
+2026-11-25 09:49:20,590 nested Manoj Kumar S    -> +-60d | bmi+slope | ridge1 | train: CPET labels only
+2026-11-25 09:49:21,581 nested Mithra M R       -> +-120d | bmi+slope+hr_ratio | ridge1 | train: CPET labels only
+2026-11-25 09:49:22,472 nested Nirmal Kumar     -> +-120d | bmi+slope | ridge1 | train: CPET labels only
+2026-11-25 09:49:23,295 nested Niruba           -> +-120d | bmi+slope+hr_ratio | ridge1 | train: CPET labels only
+2026-11-25 09:49:24,200 nested Pragadeesh SK    -> +-120d | bmi+slope+hr_max | ridge5 | train: CPET labels only
+2026-11-25 09:49:25,065 nested Rahul Balaji     -> +-120d | bmi+slope+hr_ratio | ridge1 | train: CPET labels only
+2026-11-25 09:49:25,849 nested Sarabeshwar L    -> +-120d | bmi+slope+hr_ratio | ridge1 | train: CPET labels only
+2026-11-25 09:49:26,675 nested Sri Ashwath      -> +-120d | bmi+slope+hr_ratio | ridge1 | train: CPET labels only
+2026-11-25 09:49:27,519 nested Surendhar G      -> +-120d | bmi+slope+hr_ratio | ridge1 | train: CPET labels only
+2026-11-25 09:49:28,583 nested Vasan C          -> +-120d | bmi+slope+hr_rest | ridge1 | train: CPET labels only
+2026-11-25 09:49:29,299 nested Vignesh V        -> +-120d | bmi+slope+hr_ratio | ridge1 | train: CPET labels only
+2026-11-25 09:49:29,934 nested Yesh             -> +-120d | bmi+slope+hr_ratio | ridge1 | train: CPET labels only
+2026-11-25 09:49:30,618 nested Yuvan Shravan S  -> +-120d | bmi+slope+hr_ratio | ridge1 | train: CPET labels only
+2026-11-25 09:49:30,718 FINAL: +-120d | bmi+slope+hr_ratio | ridge1 | train: CPET labels only
+  VO2max = 97.005 -1.7728 x bmi -153.9891 x slope +2.2717 x hr_ratio
+2026-11-25 09:49:30,745 
+group         All 21  CPET-labelled (17)  Free-training (17)  Free-training, CPET-labelled (13)  Ramp-test (4)  labels.csv labels (4)
+n             21.000              17.000              17.000                             13.000          4.000                  4.000
+MAE            4.913               3.543               4.924                              3.137          4.866                 10.733
+RMSD_RMSE      6.804               4.781               6.984                              4.344          5.983                 12.080
+bias           1.971               0.148               1.645                             -0.839          3.356                  9.718
+median_abs     3.202               3.019               3.202                              2.229          4.369                 12.047
+max_abs       16.808              10.044              16.808                              9.472         10.044                 16.808
+MAPE_pct      10.105               7.092               9.370                              5.203         13.231                 22.912
+accuracy_pct  89.895              92.908              90.630                             94.797         86.769                 77.088
+SD_diff        6.673               4.925               6.996                              4.437          5.719                  8.287
+pearson_r      0.741               0.884               0.192                              0.542          0.805                  0.079
+R2             0.499               0.777              -0.188                              0.242          0.359                 -3.004
+spearman       0.678               0.838               0.456                              0.692          1.000                  0.400
+CCC            0.712               0.867               0.160                              0.498          0.734                  0.028
+SEE            7.153               5.089               7.435                              4.723          8.461                 17.084
+LoA_low      -11.109              -9.506             -12.067                             -9.535         -7.853                 -6.524
+LoA_high      15.051               9.802              15.357                              7.857         14.565                 25.960
+within_2_pct  33.333              41.176              35.294                             46.154         25.000                  0.000
+within_3_pct  42.857              47.059              47.059                             53.846         25.000                 25.000
+within_5_pct  61.905              70.588              64.706                             76.923         50.000                 25.000
+2026-11-25 09:49:31,408 Excel D:\VO2 estimation\VO2max_v15_actual_vs_predicted.xlsx | 56 s

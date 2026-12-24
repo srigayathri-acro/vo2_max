@@ -1,0 +1,5 @@
+athlete,session_type,actual,pred,err
+Yesh,ramp_test,38.3,38.39,0.09
+Ganesh,ramp_test,44.4,44.35,-0.05
+Abhisek,ramp_test,44.6,44.59,-0.01
+Karthikrishna,ramp_test,26.2,26.17,-0.03

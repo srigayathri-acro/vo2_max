@@ -1,0 +1,20 @@
+{
+  "name": "eq_slope",
+  "feats": [
+    "slope"
+  ],
+  "equation": "VO2max = 69.510 -230.6921 x slope",
+  "interval_halfwidth": 4.29577698788366,
+  "loao_mae": 2.745235848185772,
+  "trained_on": [
+    "Yesh",
+    "Ganesh",
+    "Abhisek",
+    "Karthikrishna",
+    "Nirmal Kumar",
+    "Surendhar G",
+    "Manoj Kumar S",
+    "Rahul Balaji",
+    "Sarabeshwar L"
+  ]
+}

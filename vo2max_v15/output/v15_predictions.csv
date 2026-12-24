@@ -1,0 +1,22 @@
+athlete,type,label,vo2max,data_used,hours,slope,hr_rest,hr_max,bmi,pred,pred_fixed_final,pred_final_fit,nested_choice,diff
+Abhisek,ramp_test,cpet,44.6,all,0.306,0.107,90.605,211.385,19.469,54.644,54.243,51.317,+-60d | bmi+slope | ols | train: CPET labels only,10.044
+Ajay D,free_training,cpet,59.4,+-120 d,200.45,0.031,60.391,169.428,22.053,58.74,59.607,59.561,+-120d | bmi+slope | ridge1 | train: CPET labels only,-0.66
+Akash Raj,free_training,cpet,57.0,+-120 d,120.092,0.037,80.692,176.027,22.243,56.817,56.806,56.844,+-120d | bmi+slope+hr_ratio | ridge1 | train: CPET labels only,-0.183
+Ganesh,ramp_test,cpet,44.4,all,0.303,0.113,64.59,189.87,23.97,41.381,43.499,43.717,+-60d | ramp+bmi+slope+hr_rest | ridge5 | train: CPET labels only,-3.019
+Gokul Krishna,free_training,labels.csv,47.1,all,327.85,0.055,77.882,185.727,20.679,57.295,57.295,57.295,+-120d | bmi+slope+hr_ratio | ridge1 | train: CPET labels only,10.195
+Gokul V,free_training,cpet,49.0,+-120 d,375.772,0.054,66.501,164.781,23.809,52.702,52.721,52.147,+-120d | bmi+slope+hr_ratio | ridge1 | train: CPET labels only,3.702
+Jayaraman T,free_training,labels.csv,58.8,all,454.197,0.064,71.425,180.066,20.378,56.769,56.769,56.769,+-120d | bmi+slope+hr_ratio | ridge1 | train: CPET labels only,-2.031
+Karthikrishna,ramp_test,cpet,26.2,all,0.386,0.179,79.82,193.897,27.636,31.919,25.494,25.946,+-60d | ramp+bmi+slope+hr_rest | ridge5 | train: CPET labels only,5.719
+Manoj Kumar S,free_training,cpet,59.6,+-120 d,388.189,0.06,63.701,174.952,19.401,57.371,59.577,59.583,+-60d | bmi+slope | ridge1 | train: CPET labels only,-2.229
+Mithra M R,free_training,labels.csv,50.0,all,272.089,0.053,63.555,189.907,16.228,66.808,66.808,66.808,+-120d | bmi+slope+hr_ratio | ridge1 | train: CPET labels only,16.808
+Nirmal Kumar,free_training,cpet,61.5,+-120 d,46.75,0.036,95.153,181.678,17.452,67.271,66.807,64.905,+-120d | bmi+slope | ridge1 | train: CPET labels only,5.771
+Niruba,free_training,cpet,56.0,+-120 d,47.017,0.034,65.517,178.651,23.139,57.134,57.134,56.898,+-120d | bmi+slope+hr_ratio | ridge1 | train: CPET labels only,1.134
+Pragadeesh SK,free_training,cpet,57.3,+-120 d,34.203,0.068,78.851,196.966,19.864,53.592,56.923,56.971,+-120d | bmi+slope+hr_max | ridge5 | train: CPET labels only,-3.708
+Rahul Balaji,free_training,cpet,56.6,+-120 d,57.472,0.053,85.604,184.77,21.363,55.734,55.735,55.852,+-120d | bmi+slope+hr_ratio | ridge1 | train: CPET labels only,-0.866
+Sarabeshwar L,free_training,cpet,50.6,+-120 d,209.433,0.061,69.517,187.826,22.68,53.802,53.811,53.475,+-120d | bmi+slope+hr_ratio | ridge1 | train: CPET labels only,3.202
+Sri Ashwath,free_training,cpet,66.7,closest 15 h,15.0,0.057,77.682,170.466,19.503,57.228,57.217,58.58,+-120d | bmi+slope+hr_ratio | ridge1 | train: CPET labels only,-9.472
+Surendhar G,free_training,cpet,58.9,+-120 d,66.308,0.034,66.404,170.233,21.79,59.002,59.003,58.991,+-120d | bmi+slope+hr_ratio | ridge1 | train: CPET labels only,0.102
+Vasan C,free_training,cpet,67.2,+-120 d,51.792,0.05,71.551,180.305,20.375,58.477,58.0,58.847,+-120d | bmi+slope+hr_rest | ridge1 | train: CPET labels only,-8.723
+Vignesh V,free_training,cpet,56.3,closest 15 h,15.0,0.037,84.01,176.339,21.949,57.322,57.315,57.089,+-120d | bmi+slope+hr_ratio | ridge1 | train: CPET labels only,1.022
+Yesh,ramp_test,cpet,38.3,all,0.506,0.134,69.936,194.618,24.683,38.98,39.057,38.876,+-120d | bmi+slope+hr_ratio | ridge1 | train: CPET labels only,0.68
+Yuvan Shravan S,free_training,labels.csv,42.2,all,34.128,0.047,69.549,168.33,22.093,56.098,56.098,56.098,+-120d | bmi+slope+hr_ratio | ridge1 | train: CPET labels only,13.898

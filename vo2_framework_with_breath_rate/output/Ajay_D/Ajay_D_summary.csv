@@ -1,0 +1,2 @@
+athlete,sport,n_sessions,hours_recorded,vo2max_est_ml_kg_min,vo2max_low,vo2max_high,vo2max_raw_curve_based,hr_max_used,peak_vo2_30s_ml_kg_min,mean_vo2_ml_kg_min,share_rest,share_moving,share_sprint,sprint_minutes,model_layer,rms_edges_rest_moving_sprint
+Ajay D,sprint,213,352.06,58.8,52.6,65.0,57.8,185.9,58.3,23.7,0.327,0.572,0.098,2059.8,HR (lab-trained) + RMS state,"[19, 184]"

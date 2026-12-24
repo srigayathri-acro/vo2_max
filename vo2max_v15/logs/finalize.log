@@ -1,0 +1,43 @@
+FINAL bmi+slope VO2max = 103.967 -1.8599 x bmi -146.7232 x slope {'bmi+slope': np.float64(4.144884903670667), 'bmi+slope+hr_rest': np.float64(4.1772164194751795)}
+group         All 21  CPET-labelled (17)  Free-training (17)  Free-training CPET-labelled (13)  Ramp-test (4)  labels.csv labels (4)
+n             21.000              17.000              17.000                            13.000          4.000                  4.000
+MAE            4.410               2.913               4.827                             2.998          2.639                 10.771
+RMSD           6.409               4.038               6.873                             4.092          3.857                 12.098
+bias           1.699              -0.188               1.696                            -0.772          1.709                  9.717
+median_abs     2.107               1.717               2.210                             1.717          1.291                 12.059
+max_abs       16.858               8.793              16.858                             8.793          7.432                 16.858
+MAPE_pct       8.631               5.255               9.202                             4.964          6.201                 22.976
+accuracy_pct  91.369              94.745              90.798                            95.036         93.799                 77.024
+SD_diff        6.333               4.158               6.866                             4.183          3.993                  8.320
+pearson_r      0.777               0.918               0.232                             0.602          0.930                  0.077
+R2             0.556               0.841              -0.151                             0.327          0.733                 -3.015
+spearman       0.738               0.922               0.537                             0.824          1.000                  0.400
+CCC            0.760               0.912               0.194                             0.558          0.894                  0.027
+SEE            6.738               4.299               7.317                             4.449          5.455                 17.109
+LoA_low      -10.713              -8.338             -11.761                            -8.970         -6.116                 -6.591
+LoA_high      14.110               7.961              15.153                             7.427          9.535                 26.025
+within_2_pct  47.619              58.824              41.176                            53.846         75.000                  0.000
+within_3_pct  61.905              70.588              58.824                            69.231         75.000                 25.000
+within_5_pct  66.667              76.471              64.706                            76.923         75.000                 25.000
+        athlete      label  vo2max  pred  diff
+        Abhisek       cpet    44.6  52.0   7.4
+         Ajay D       cpet    59.4  58.2  -1.2
+      Akash Raj       cpet    57.0  55.8  -1.2
+         Ganesh       cpet    44.4  42.5  -1.9
+  Gokul Krishna labels.csv    47.1  57.4  10.3
+        Gokul V       cpet    49.0  52.6   3.6
+    Jayaraman T labels.csv    58.8  56.7  -2.1
+  Karthikrishna       cpet    26.2  26.7   0.5
+  Manoj Kumar S       cpet    59.6  60.3   0.7
+     Mithra M R labels.csv    50.0  66.9  16.9
+   Nirmal Kumar       cpet    61.5  67.0   5.5
+         Niruba       cpet    56.0  56.7   0.7
+  Pragadeesh SK       cpet    57.3  55.6  -1.7
+   Rahul Balaji       cpet    56.6  54.4  -2.2
+  Sarabeshwar L       cpet    50.6  52.9   2.3
+    Sri Ashwath       cpet    66.7  57.9  -8.8
+    Surendhar G       cpet    58.9  58.3  -0.6
+        Vasan C       cpet    67.2  58.4  -8.8
+      Vignesh V       cpet    56.3  57.9   1.6
+           Yesh       cpet    38.3  39.0   0.7
+Yuvan Shravan S labels.csv    42.2  56.0  13.8

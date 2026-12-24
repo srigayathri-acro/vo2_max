@@ -1,0 +1,5 @@
+athlete,session_type,cpet_file,cpet_test_date,wearable_first,wearable_last,sessions_used,days_between_cpet_and_wearable,hours_used,vo2max_results_sheet,vo2max_rolling_30s,rer_peak,flags
+Yesh,ramp_test,acro_enhance Yesh 20260507 CPET BxB_20261119094249.xlsx,07-05-2026,2026-05-07 12:09,2026-05-07 12:40,1,0.0,0.51,38.3,39.0,1.05,RER<1.10 (maybe not maximal)
+Ganesh,ramp_test,ACRO_Enhance Ganesh 20260507 CPET BxB_20261119094230.xlsx,07-05-2026,2026-05-07 12:54,2026-05-07 13:14,2,0.0,0.3,44.4,45.4,1.26,
+Abhisek,ramp_test,Acro_enhance Abhisek 20260507 CPET BxB_20261119094158.xlsx,07-05-2026,2026-05-07 14:09,2026-05-07 14:28,1,0.0,0.31,44.6,45.5,1.24,
+Karthikrishna,ramp_test,Acro_Enchance Karthikrishna 20260507 CPET BxB_20261119093635.xlsx,07-05-2026,2026-05-07 13:29,2026-05-07 13:53,1,0.0,0.39,26.2,26.8,1.42,VO2max < 30 (check test)

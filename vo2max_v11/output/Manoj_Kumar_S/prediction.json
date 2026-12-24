@@ -1,0 +1,18 @@
+{
+  "athlete": "Manoj Kumar S",
+  "vo2max_pred": 56.3,
+  "range_80pct": [
+    53.4,
+    59.3
+  ],
+  "features": {
+    "bmi": 20.452,
+    "slope": 0.0567
+  },
+  "model": "eq_bmi_slope",
+  "equation": "VO2max = 90.034 -1.1721 x bmi -171.9161 x slope",
+  "hours_used": 16.35,
+  "warnings": [
+    "only 16.4 h of data (training athletes had 34-98 h): slope may be unreliable."
+  ]
+}

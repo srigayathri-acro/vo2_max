@@ -1,0 +1,2 @@
+athlete,sport,n_sessions,hours_recorded,vo2max_est_ml_kg_min,vo2max_low,vo2max_high,vo2max_raw_curve_based,hr_max_used,peak_vo2_30s_ml_kg_min,mean_vo2_ml_kg_min,share_rest,share_moving,share_sprint,sprint_minutes,model_layer,rms_edges_rest_moving_sprint
+Kaustubh Vibhandik,sprint,3,5.21,62.8,56.6,69.0,62.1,211.9,62.4,36.9,0.321,0.361,0.318,99.3,HR (lab-trained) + RMS state,"[44, 165]"

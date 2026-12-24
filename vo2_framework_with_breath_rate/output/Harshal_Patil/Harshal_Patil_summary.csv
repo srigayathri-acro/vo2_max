@@ -1,0 +1,2 @@
+athlete,sport,n_sessions,hours_recorded,vo2max_est_ml_kg_min,vo2max_low,vo2max_high,vo2max_raw_curve_based,hr_max_used,peak_vo2_30s_ml_kg_min,mean_vo2_ml_kg_min,share_rest,share_moving,share_sprint,sprint_minutes,model_layer,rms_edges_rest_moving_sprint
+Harshal Patil,sprint,11,20.42,62.6,56.4,68.8,61.8,190.4,62.2,33.5,0.232,0.434,0.333,408.2,HR (lab-trained) + RMS state,"[29, 149]"

@@ -1,0 +1,94 @@
+11:36:13 INFO athlete Yesh
+11:36:14 INFO   loading wearable D:\VO2 estimation\vo2max_v11\data\dataset\WEARABLE\Yesh_Ganesh_Abhisek_Karthikrishna
+11:36:14 INFO athlete Ganesh
+11:36:15 INFO   loading wearable D:\VO2 estimation\vo2max_v11\data\dataset\WEARABLE\Yesh_Ganesh_Abhisek_Karthikrishna
+11:36:15 INFO athlete Abhisek
+11:36:16 INFO   loading wearable D:\VO2 estimation\vo2max_v11\data\dataset\WEARABLE\Yesh_Ganesh_Abhisek_Karthikrishna
+11:36:16 INFO athlete Karthikrishna
+11:36:17 INFO   loading wearable D:\VO2 estimation\vo2max_v11\data\dataset\WEARABLE\Yesh_Ganesh_Abhisek_Karthikrishna
+11:36:18 INFO athlete Nirmal Kumar
+11:36:21 INFO   loading wearable D:\VO2 estimation\vo2max_v11\data\dataset\WEARABLE\Nirmal Kumar
+11:36:23 INFO athlete Surendhar G
+11:36:25 INFO   loading wearable D:\VO2 estimation\vo2max_v11\data\dataset\WEARABLE\Surendhar G
+11:36:29 INFO athlete Manoj Kumar S
+11:36:30 INFO   loading wearable D:\VO2 estimation\vo2max_v11\data\dataset\WEARABLE\Manoj kumar S
+11:36:32 INFO athlete Niruba
+11:36:33 INFO   loading wearable D:\VO2 estimation\vo2max_v11\data\dataset\WEARABLE\Niruba
+11:36:34 INFO athlete Pragadeesh SK
+11:36:34 INFO   loading wearable D:\VO2 estimation\vo2max_v11\data\dataset\WEARABLE\Pragadeesh SK
+11:36:35 INFO athlete Gokul V
+11:36:35 INFO   loading wearable D:\VO2 estimation\vo2max_v11\data\dataset\WEARABLE\Gokul V
+11:36:37 INFO athlete Akash Raj
+11:36:38 INFO   loading wearable D:\VO2 estimation\vo2max_v11\data\dataset\WEARABLE\Akash Raj
+11:36:39 INFO athlete Rahul Balaji
+11:36:40 INFO   loading wearable D:\VO2 estimation\vo2max_v11\data\dataset\WEARABLE\Rahul Balaji
+11:36:41 INFO athlete Vasan C
+11:36:42 INFO   loading wearable D:\VO2 estimation\vo2max_v11\data\dataset\WEARABLE\Vasan C
+11:36:43 INFO athlete Ajay D
+11:36:43 INFO   loading wearable D:\VO2 estimation\vo2max_v11\data\dataset\WEARABLE\Ajay D
+11:36:44 INFO athlete Sarabeshwar L
+11:36:45 INFO   loading wearable D:\VO2 estimation\vo2max_v11\data\dataset\WEARABLE\Sarabeshwar L
+11:36:47 INFO athlete Gokul Krishna
+11:36:47 INFO   loading wearable D:\VO2 estimation\vo2max_V9\project\data\wearable\Gokul Krishna
+11:36:57 INFO athlete Vignesh V
+11:36:57 INFO   loading wearable D:\VO2 estimation\vo2max_V9\project\data\wearable\Vignesh V
+11:36:59 INFO athlete Jayaraman T
+11:36:59 INFO   loading wearable D:\VO2 estimation\vo2max_V9\project\data\wearable\Jayaraman T
+11:37:15 INFO athlete Mithra M R
+11:37:15 INFO   loading wearable D:\VO2 estimation\vo2max_V9\project\data\wearable\Mithra M R
+11:37:24 INFO athlete Yuvan Shravan S
+11:37:24 INFO   loading wearable D:\VO2 estimation\vo2max_V9\project\data\wearable\Yuvan Shravan S
+11:37:24 INFO Pool: 20 athletes  {'high': 1, 'low': 5, 'mid': 14}
+11:37:25 INFO Training set (9): {'high': ['Nirmal Kumar'], 'low': ['Yesh', 'Ganesh', 'Abhisek', 'Karthikrishna'], 'mid': ['Surendhar G', 'Manoj Kumar S', 'Rahul Balaji', 'Sarabeshwar L']}
+11:37:25 INFO External test set (11): ['Niruba', 'Pragadeesh SK', 'Gokul V', 'Akash Raj', 'Vasan C', 'Ajay D', 'Gokul Krishna', 'Vignesh V', 'Jayaraman T', 'Mithra M R', 'Yuvan Shravan S']
+11:37:25 WARNING Only 1 athlete(s) with VO2max >= 60 exist in the data - the high range cannot be fully balanced.
+11:37:31 INFO LOAO on training athletes:
+                 model  n    mae   rmse   bias  max_abs  pearson_r  within_2  within_3  within_5  mae_free_training  mae_ramp_test
+              eq_slope  9  2.745  3.974  0.319    9.372      0.934     0.556     0.556     0.889              3.722          1.525
+          eq_bmi_slope  9  2.935  4.009  0.447    8.227      0.934     0.444     0.778     0.778              2.963          2.899
+        eq_slope_pulse  9  3.666  5.374  1.054   11.063      0.882     0.556     0.556     0.778              3.861          3.422
+      et_hr_rms_anthro  9  5.524  8.822  0.514   23.925      0.609     0.333     0.556     0.667              4.139          7.255
+mean_same_session_type  9  5.763  7.510 -0.000   16.233      0.745     0.333     0.444     0.444              3.840          8.167
+        eq_auto_nested  9  5.916  8.478  1.762   19.454      0.664     0.444     0.444     0.556              6.306          5.429
+        et_hr_rms_only  9  6.059  9.154  0.678   24.421      0.565     0.222     0.444     0.556              4.295          8.263
+                eq_bmi  9  6.381  7.774  0.787   15.599      0.719     0.111     0.333     0.556              5.327          7.698
+          eq_bmi_pulse  9  7.228  9.497  1.710   19.225      0.619     0.333     0.333     0.444              4.007         11.253
+            eq_rms_hrr  9  8.964 11.716 -0.542   28.912      0.177     0.000     0.222     0.333              6.551         11.981
+              eq_pulse  9  9.056 11.700 -0.468   29.065      0.156     0.000     0.111     0.222              6.637         12.080
+                eq_uth  9 10.371 12.635 -0.700   26.727     -0.391     0.111     0.111     0.222              9.883         10.981
+              mean_all  9 10.592 12.447  0.000   25.612     -1.000     0.111     0.111     0.222              9.532         11.916
+11:37:31 INFO Selected (v12 rule): eq_slope  |  VO2max = 69.510 -230.6921 x slope
+11:37:31 INFO Accuracy metrics:
+                             group    n   MAE  RMSE  bias_mean_diff  median_abs_error  max_abs_error  MAPE_pct  SD_of_diff  LoA_low_95  LoA_high_95  pearson_r    R2  spearman_rho  CCC_lin  within_2_pct  within_3_pct  within_5_pct
+    External test (not trained on) 11.0  5.64  7.00            4.27              4.03          16.47     11.47        5.82       -7.14        15.68       0.11 -0.77          0.12     0.05          9.09         18.18         54.55
+ Training athletes (leave-one-out)  9.0  2.75  3.97            0.32              1.24           9.37      5.91        4.20       -7.92         8.55       0.93  0.87          0.87     0.93         55.56         55.56         88.89
+                      All athletes 20.0  4.34  5.84            2.49              3.82          16.47      8.97        5.42       -8.13        13.11       0.81  0.55          0.54     0.77         30.00         35.00         70.00
+External test - CPET-labelled only  6.0  3.47  3.90            2.30              3.60           5.60      6.42        3.45       -4.47         9.07       0.48 -0.41          0.20     0.37         16.67         33.33         66.67
+         External test - low range  1.0 16.47 16.47           16.47             16.47          16.47     39.02         NaN         NaN          NaN        NaN   NaN           NaN      NaN          0.00          0.00          0.00
+         Training LOAO - low range  4.0  1.52  2.26            0.90              0.76           4.32      5.15        2.39       -3.77         5.58       0.99  0.91          1.00     0.94         75.00         75.00        100.00
+         External test - mid range 10.0  4.56  5.18            3.05              3.90           9.72      8.72        4.41       -5.60        11.70       0.27 -0.60          0.15     0.17         10.00         20.00         60.00
+         Training LOAO - mid range  4.0  4.58  5.51           -0.11              4.07           9.37      8.03        6.37      -12.59        12.37       0.08 -1.42         -0.20     0.08         25.00         25.00         75.00
+        Training LOAO - high range  1.0  0.31  0.31           -0.31              0.31           0.31      0.50         NaN         NaN          NaN        NaN   NaN           NaN      NaN        100.00        100.00        100.00
+11:37:32 INFO Per-athlete:
+        athlete vo2_range  selected_for_training  vo2max  pred_honest  diff
+           Yesh       low                   True    38.3         38.6   0.3
+         Ganesh       low                   True    44.4         43.2  -1.2
+        Abhisek       low                   True    44.6         44.9   0.3
+  Karthikrishna       low                   True    26.2         30.5   4.3
+   Nirmal Kumar      high                   True    61.5         61.2  -0.3
+    Surendhar G       mid                   True    58.9         62.8   3.9
+  Manoj Kumar S       mid                   True    59.6         50.2  -9.4
+         Niruba       mid                  False    56.0         61.6   5.6
+  Pragadeesh SK       mid                  False    57.3         53.8  -3.5
+        Gokul V       mid                  False    49.0         54.4   5.4
+      Akash Raj       mid                  False    57.0         59.1   2.1
+   Rahul Balaji       mid                   True    56.6         57.4   0.8
+        Vasan C       mid                  False    54.2         57.9   3.7
+         Ajay D       mid                  False    59.4         59.9   0.5
+  Sarabeshwar L       mid                   True    50.6         54.9   4.3
+  Gokul Krishna       mid                  False    47.1         56.8   9.7
+      Vignesh V       mid                  False    56.3         60.1   3.8
+    Jayaraman T       mid                  False    58.8         54.8  -4.0
+     Mithra M R       mid                  False    50.0         57.2   7.2
+Yuvan Shravan S       low                  False    42.2         58.7  16.5
+11:37:32 INFO Excel: D:\VO2 estimation\vo2max_v13\output\VO2max_v13_actual_vs_predicted.xlsx | done in 79 s

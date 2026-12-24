@@ -1,0 +1,2 @@
+athlete,sport,n_sessions,hours_recorded,vo2max_est_ml_kg_min,vo2max_low,vo2max_high,vo2max_raw_curve_based,hr_max_used,peak_vo2_30s_ml_kg_min,mean_vo2_ml_kg_min,share_rest,share_moving,share_sprint,sprint_minutes,model_layer,rms_edges_rest_moving_sprint
+Dhanya Sri Anandraj,sprint,112,217.37,56.9,50.7,63.1,55.9,212.1,56.5,26.1,0.449,0.474,0.076,992.4,HR (lab-trained) + RMS state,"[22, 171]"

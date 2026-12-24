@@ -1,0 +1,64 @@
+{
+  "version": 2,
+  "label": "VO2max (mL/kg/min), source=results_sheet",
+  "n_athletes": 11,
+  "use_anthropometrics": false,
+  "session_types": {
+    "free_training": {
+      "candidate": "mean_same_type",
+      "params": {
+        "kind": "mean",
+        "value": 55.528571428571425,
+        "n": 7
+      },
+      "loao_mae": 4.261904761904762,
+      "baseline_mean_loao_mae": 4.261904761904762,
+      "loao_errors": [
+        -3.933333333333337,
+        7.616666666666667,
+        5.749999999999993,
+        -1.7166666666666686,
+        -4.750000000000007,
+        1.5499999999999972,
+        -4.516666666666666
+      ],
+      "train_feature_range": {},
+      "train_vo2max_range": [
+        26.2,
+        59.6
+      ],
+      "n_train": 11
+    },
+    "ramp_test": {
+      "candidate": "ramp_duration_linear",
+      "params": {
+        "slope": 2.3016393442622958,
+        "intercept": 24.181557377049167,
+        "kind": "linear",
+        "features": [
+          "ramp_min"
+        ],
+        "n": 4
+      },
+      "loao_mae": 2.1652972633232865,
+      "baseline_mean_loao_mae": 8.166666666666668,
+      "loao_errors": [
+        2.177634011090575,
+        -3.211022044088189,
+        1.2860465116278945,
+        -1.9864864864864877
+      ],
+      "train_feature_range": {
+        "ramp_min": [
+          0.8333333333333334,
+          9.166666666666666
+        ]
+      },
+      "train_vo2max_range": [
+        26.2,
+        44.6
+      ],
+      "n_train": 4
+    }
+  }
+}

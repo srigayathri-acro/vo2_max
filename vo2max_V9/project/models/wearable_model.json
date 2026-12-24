@@ -1,0 +1,359 @@
+{
+  "meta": {
+    "version": "0.1.0+16a603b4",
+    "trained": "2026-11-19T09:25:09",
+    "training_data_hash": "16a603b4f8705328964aa008a2d84df87bc1bcdb",
+    "n_athletes": 10,
+    "athletes": [
+      "Sarabeshwar L",
+      "Gokul Krishna",
+      "Vignesh V",
+      "Nirmal Kumar",
+      "Manoj Kumar S",
+      "Ajay D",
+      "Akash Raj",
+      "Jayaraman T",
+      "Mithra M R",
+      "Yuvan Shravan S"
+    ],
+    "n_lab_tests": 57,
+    "label_unit": "ml_kg_min",
+    "excluded_athletes": [],
+    "config": {
+      "paths": {
+        "data_dir": "data",
+        "cpet_train": "cpet_train",
+        "balke": "Balke protocol datasets",
+        "holdout": "holdout_400m",
+        "wearable": "wearable",
+        "paired": "paired",
+        "labels": "labels.csv",
+        "output_dir": "output",
+        "models_dir": "models"
+      },
+      "labels": {
+        "columns": {
+          "person_id": "person_id",
+          "vo2max": "vo2max",
+          "age": "age",
+          "resting_hr": "resting_hr",
+          "sex": "sex",
+          "weight_kg": "weight_kg",
+          "height_cm": "height_cm"
+        },
+        "vo2max_unit": "ml_kg_min",
+        "sex_coding": {
+          "M": 1,
+          "F": 0
+        },
+        "name_aliases": {
+          "Yuvan Shravan S": [
+            "S Yuvan Saravan"
+          ]
+        }
+      },
+      "cpet": {
+        "sheet": "Data",
+        "header_scan_rows": 12,
+        "columns": {
+          "time": [
+            "t"
+          ],
+          "vo2": [
+            "VO2"
+          ],
+          "vco2": [
+            "VCO2"
+          ],
+          "rer": [
+            "RQ",
+            "RER",
+            "R"
+          ],
+          "hr": [
+            "HR"
+          ],
+          "vo2_kg": [
+            "VO2/Kg",
+            "VO2/kg"
+          ],
+          "mets": [
+            "METS"
+          ],
+          "speed": [
+            "Speed",
+            "Vel"
+          ],
+          "grade": [
+            "Grade",
+            "Slope"
+          ],
+          "power": [
+            "Power",
+            "Load",
+            "WR"
+          ]
+        },
+        "vo2_kg_source": "column",
+        "vo2max_rolling_s": 30,
+        "max_criteria": {
+          "rer_min": 1.1,
+          "plateau_ml_min": 150,
+          "plateau_lookback_s": 60
+        },
+        "exclude_if_rer_below": 1.1,
+        "exclude_if_no_plateau": false
+      },
+      "lab": {
+        "weight_kg_override": {},
+        "use_windows_until": "peak",
+        "o2pulse_normalisation": "per_kg",
+        "min_windows_per_class": 12
+      },
+      "windowing": {
+        "window_s": 60,
+        "step_s": 10,
+        "min_valid_fraction": 0.7,
+        "nominal_period_s": 3
+      },
+      "cleaning": {
+        "hr_min": 35,
+        "hr_max": 230,
+        "hr_jump_fraction": 0.2,
+        "hr_jump_max_gap_s": 10,
+        "rms_max": 10000,
+        "nonwear_flat_min_s": 300,
+        "nonwear_eps": 1e-09,
+        "use_hr_quality": false,
+        "hr_quality_min": 0.5
+      },
+      "athletes": {
+        "min_valid_hours": 32,
+        "hr_max_source": "observed",
+        "hr_max_percentile": 99.5,
+        "resting_hr_source": "readiness",
+        "resting_hr_fallback_percentile": 1,
+        "streams": {
+          "accel": "Accelerometer-RMS",
+          "hr": "Corrected-HR-Training",
+          "hr_quality": "HR-Quality-Training",
+          "hr_readiness": "Corrected-HR-Readiness",
+          "training_metrics": "Training-Metrics"
+        }
+      },
+      "classes": {
+        "names": [
+          "sedentary",
+          "moderate",
+          "vigorous"
+        ],
+        "mets_bounds": [
+          3.0,
+          6.0
+        ],
+        "rms_method": "proxy_grid",
+        "hrr_bounds_method": "learn_from_lab",
+        "hrr_bounds_fixed": [
+          0.3,
+          0.6
+        ],
+        "rms_percentile_fallback": [
+          50,
+          85
+        ],
+        "rms_fixed": [
+          20,
+          120
+        ],
+        "grid_percentiles": [
+          2,
+          4,
+          6,
+          8,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35,
+          40,
+          45,
+          50,
+          55,
+          60,
+          65,
+          70,
+          75,
+          80,
+          85,
+          90,
+          95
+        ],
+        "grid_max_windows": 60000,
+        "min_windows_per_class": 30
+      },
+      "model": {
+        "per_class_method": "ols",
+        "ridge_alpha": 1.0,
+        "aggregation": "class_mean",
+        "calibration_params": "pw",
+        "anthro_ridge_alpha": 3.0,
+        "anthro_features": [
+          "age",
+          "sex",
+          "weight_kg",
+          "height_cm"
+        ]
+      },
+      "validation": {
+        "bootstrap_reps": 2000,
+        "seed": 42
+      },
+      "runtime": {
+        "cache_windows": true,
+        "log_level": "INFO"
+      }
+    },
+    "warning": "Validated accuracy of these models is NOT better than predicting the mean - see output/results.md"
+  },
+  "design1": {
+    "thresholds": [
+      20.726385416668563,
+      55.81350208333294
+    ],
+    "thr_info": {
+      "method": "proxy_grid",
+      "score": 0.5538289138664308
+    },
+    "hrr_bounds": [
+      0.20000000000000007,
+      0.5000000000000002
+    ],
+    "lab_equations": {
+      "0": {
+        "a": 7.410586629167028,
+        "b": 509.29894623691786,
+        "n": 12,
+        "r": 0.8628519685466969,
+        "rmse_fit": 5.92168670260961,
+        "ok": true
+      },
+      "1": {
+        "a": -9.755529854400244,
+        "b": 344.5234669326826,
+        "n": 29,
+        "r": 0.7079796926279851,
+        "rmse_fit": 7.374677558197929,
+        "ok": true
+      },
+      "2": {
+        "a": -0.12912458001127192,
+        "b": 208.45207583054386,
+        "n": 56,
+        "r": 0.9111075879864442,
+        "rmse_fit": 3.9943807787429573,
+        "ok": true
+      }
+    },
+    "lab_norm": "per_kg",
+    "n_lab_tests": 57,
+    "calibration": {
+      "class_mean|p1": {
+        "c": 0.26987259524488344,
+        "d": 0.0,
+        "p": 1.0
+      },
+      "class_mean|p2": {
+        "c": -0.020585468943514387,
+        "d": 57.23061329862667,
+        "p": 1.0
+      },
+      "class_mean|ppw": {
+        "c": 0.171774793347009,
+        "d": 0.0,
+        "p": 0.1
+      },
+      "time_weighted|p1": {
+        "c": 0.16141887315182793,
+        "d": 0.0,
+        "p": 1.0
+      },
+      "time_weighted|p2": {
+        "c": -0.011374624709260732,
+        "d": 56.659067325057194,
+        "p": 1.0
+      },
+      "time_weighted|ppw": {
+        "c": 0.1850709755239374,
+        "d": 0.0,
+        "p": 0.1
+      }
+    },
+    "n_train_athletes": 10
+  },
+  "design2": {
+    "thresholds": [
+      20.726385416668563,
+      55.81350208333294
+    ],
+    "thr_info": {
+      "method": "proxy_grid",
+      "score": 0.5538289138664308
+    },
+    "equations": {
+      "0": {
+        "a": 57.44909566224147,
+        "b": -39.05042443890159,
+        "n": 10,
+        "r": -0.15246710782960451,
+        "rmse_fit": 6.230429073593194,
+        "ok": true
+      },
+      "1": {
+        "a": 110.52023424902009,
+        "b": -175.5249146440749,
+        "n": 10,
+        "r": -0.6979837289974451,
+        "rmse_fit": 4.514475896030246,
+        "ok": true
+      },
+      "2": {
+        "a": 54.737249716259576,
+        "b": -1.1435761576337655,
+        "n": 10,
+        "r": -0.16622738361785097,
+        "rmse_fit": 6.216426984400192,
+        "ok": true
+      }
+    }
+  },
+  "anthro": {
+    "features": [
+      "age",
+      "sex",
+      "weight_kg",
+      "height_cm"
+    ],
+    "alpha": 3.0,
+    "mu": [
+      21.6,
+      0.9,
+      64.83,
+      176.38
+    ],
+    "sd": [
+      1.9595917942265424,
+      0.3,
+      9.56703193263198,
+      7.705815985345096
+    ],
+    "coef": [
+      0.7157114528260655,
+      0.18509458702227854,
+      -0.6998654573322737,
+      2.054224507896996
+    ],
+    "intercept": 52.830000000000005
+  },
+  "mean_baseline": 52.830000000000005
+}

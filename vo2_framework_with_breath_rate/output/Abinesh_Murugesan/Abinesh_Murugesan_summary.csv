@@ -1,0 +1,2 @@
+athlete,sport,n_sessions,hours_recorded,vo2max_est_ml_kg_min,vo2max_low,vo2max_high,vo2max_raw_curve_based,hr_max_used,peak_vo2_30s_ml_kg_min,mean_vo2_ml_kg_min,share_rest,share_moving,share_sprint,sprint_minutes,model_layer,rms_edges_rest_moving_sprint
+Abinesh Murugesan,sprint,343,679.63,50.1,43.9,56.4,48.7,192.3,49.6,22.0,0.443,0.47,0.087,3555.1,HR (lab-trained) + RMS state,"[26, 207]"

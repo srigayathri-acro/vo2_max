@@ -1,0 +1,2 @@
+athlete,sport,n_sessions,hours_recorded,vo2max_est_ml_kg_min,vo2max_low,vo2max_high,vo2max_raw_curve_based,hr_max_used,peak_vo2_30s_ml_kg_min,mean_vo2_ml_kg_min,share_rest,share_moving,share_sprint,sprint_minutes,model_layer,rms_edges_rest_moving_sprint
+Preejith S P,sprint,12,16.05,48.4,42.1,54.6,46.9,173.0,39.3,14.0,0.399,0.565,0.036,34.2,HR (lab-trained) + RMS state,"[10, 71]"

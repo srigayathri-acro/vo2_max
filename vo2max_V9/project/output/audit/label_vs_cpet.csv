@@ -1,0 +1,7 @@
+person,file,set,name_match,weight_cpet,weight_label,height_cpet,height_label,age_cpet,age_label,anthro_agree,vo2max_cpet_30s,vo2max_cpet_results_max,vo2max_label,label_minus_cpet,label_minus_results_max,rer_peak
+Sarabeshwar L,L Sarabeshwar 20250125 CPET BxB_20250923145205.xlsm,holdout,full,65.7,67.8,170.2,168.0,21.7,23,True,52.0,50.6,50.6,-1.4,0.0,1.23
+Vignesh V,"200,400m Vignesh M 20250131 CPET BxB_20250326110745.xlsx",cpet_train,partial,69.7,60.0,178.2,177.0,26.4,19,False,57.98,56.3,56.3,-1.68,0.0,1.26
+Nirmal Kumar,100 m Nirmal Kumar 20250131 CPET BxB_20250326102650 (1).xlsm,cpet_train,full,54.8,61.2,177.2,177.8,18.1,19,False,65.76,61.5,61.5,-4.26,0.0,1.16
+Manoj Kumar S,"200,400m Manoj Kumar (1).xlsx",cpet_train,partial,61.4,64.8,177.9,178.0,21.1,22,False,61.28,59.6,45.4,-15.88,-14.2,1.24
+Ajay D,D Ajay 20250303 CPET BxB_20250519152435 (2).xlsx,holdout,full,74.5,77.0,183.8,185.0,22.3,23,True,60.17,59.4,59.4,-0.77,0.0,1.18
+Akash Raj,400 m Akash Raj 20250624 CPET BxB_20250923151619.xlsx,holdout,full,72.95,73.0,181.1,181.0,22.6,23,True,58.06,57.0,57.0,-1.06,0.0,1.13

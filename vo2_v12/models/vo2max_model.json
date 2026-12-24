@@ -1,0 +1,16 @@
+{
+  "name": "eq_bmi_slope",
+  "feats": [
+    "bmi",
+    "slope"
+  ],
+  "equation": "VO2max = 69.133 +0.3758 x bmi -297.8173 x slope",
+  "interval_halfwidth": 0.6931779432198932,
+  "loao_mae": 0.4734480767036162,
+  "trained_on": [
+    "Yesh",
+    "Ganesh",
+    "Abhisek",
+    "Karthikrishna"
+  ]
+}

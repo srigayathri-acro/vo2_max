@@ -1,0 +1,22 @@
+athlete,vo2max,pred,choice,label,diff
+Abhisek,44.6,52.03204494180044,+-120d | bmi+slope+hr_rest | huber | CPET labels only,cpet,7.4320449418004415
+Ajay D,59.4,58.15568664457871,+-120d | bmi+slope | huber | CPET labels only,cpet,-1.2443133554212906
+Akash Raj,57.0,55.82843108740672,+-120d | bmi+slope+hr_rest | huber | CPET labels only,cpet,-1.1715689125932798
+Ganesh,44.4,42.54087759021779,+-120d | bmi+slope | huber | CPET labels only,cpet,-1.8591224097822092
+Gokul Krishna,47.1,57.43841118978197,+-120d | bmi+slope | huber | CPET labels only,labels.csv,10.338411189781965
+Gokul V,49.0,52.63532284394983,+-120d | bmi+slope+hr_rest | huber | CPET labels only,cpet,3.6353228439498295
+Jayaraman T,58.8,56.69344565511637,+-120d | bmi+slope | huber | CPET labels only,labels.csv,-2.1065543448836266
+Karthikrishna,26.2,26.74170850605316,+-120d | bmi+slope | huber | CPET labels only,cpet,0.5417085060531619
+Manoj Kumar S,59.6,60.29247573444127,+-120d | bmi+slope+hr_rest | huber | CPET labels only,cpet,0.6924757344412669
+Mithra M R,50.0,66.85846273128897,+-120d | bmi+slope+hr_rest | huber | CPET labels only,labels.csv,16.858462731288967
+Nirmal Kumar,61.5,66.99241113698213,+-120d | bmi+slope | huber | CPET labels only,cpet,5.492411136982128
+Niruba,56.0,56.73266799850669,+-120d | bmi+slope+hr_rest | huber | CPET labels only,cpet,0.7326679985066917
+Pragadeesh SK,57.3,55.58275188388505,+-120d | bmi+slope+hr_rest | huber | CPET labels only,cpet,-1.7172481161149449
+Rahul Balaji,56.6,54.38976326400896,+-120d | bmi+slope+hr_rest | huber | CPET labels only,cpet,-2.210236735991039
+Sarabeshwar L,50.6,52.93557464998025,+-120d | bmi+slope | huber | CPET labels only,cpet,2.335574649980252
+Sri Ashwath,66.7,57.928097681457864,+-120d | bmi+slope+hr_rest | huber | CPET labels only,cpet,-8.77190231854214
+Surendhar G,58.9,58.306504221994004,+-120d | bmi+slope | huber | CPET labels only,cpet,-0.5934957780059946
+Vasan C,67.2,58.40732051674953,+-120d | bmi+slope+hr_rest | huber | CPET labels only,cpet,-8.792679483250474
+Vignesh V,56.3,57.877981343817034,+-120d | bmi+slope | huber | CPET labels only,cpet,1.5779813438170365
+Yesh,38.3,39.022517339628926,+-120d | bmi+slope+hr_rest | huber | CPET labels only,cpet,0.7225173396289293
+Yuvan Shravan S,42.2,55.97949057195293,+-120d | bmi+slope | huber | CPET labels only,labels.csv,13.779490571952927

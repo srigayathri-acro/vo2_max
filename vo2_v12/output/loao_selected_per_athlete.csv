@@ -1,0 +1,5 @@
+athlete,session_type,actual,pred,feats,err,abs_err
+Yesh,ramp_test,38.3,38.43,"bmi,slope",0.13,0.13
+Ganesh,ramp_test,44.4,44.17,"bmi,slope",-0.23,0.23
+Abhisek,ramp_test,44.6,43.45,"bmi,slope",-1.15,1.15
+Karthikrishna,ramp_test,26.2,25.81,"bmi,slope",-0.39,0.39

@@ -1,0 +1,2 @@
+athlete,sport,n_sessions,hours_recorded,vo2max_est_ml_kg_min,vo2max_low,vo2max_high,vo2max_raw_curve_based,hr_max_used,peak_vo2_30s_ml_kg_min,mean_vo2_ml_kg_min,share_rest,share_moving,share_sprint,sprint_minutes,model_layer,rms_edges_rest_moving_sprint
+Manojkumar S,sprint,280,496.93,57.1,50.9,63.3,55.5,184.0,58.2,21.9,0.388,0.513,0.097,2890.7,HR (lab-trained) + RMS state,"[38, 203]"

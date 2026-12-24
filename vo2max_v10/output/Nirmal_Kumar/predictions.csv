@@ -1,0 +1,2 @@
+athlete,session_type,model,predicted_vo2max,interval80_low,interval80_high,loao_mae
+Nirmal Kumar,free_training,mean_same_type,55.5,50.0,61.1,4.26

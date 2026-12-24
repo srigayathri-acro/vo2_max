@@ -1,0 +1,22 @@
+athlete,vo2max,pred,choice,label,type,diff
+Yesh,38.3,40.92278885702651,bmi+slope_norm+rest HR,cpet,ramp_test,2.6227888570265137
+Ganesh,44.4,42.54087759021778,bmi+slope (current v15),cpet,ramp_test,-1.8591224097822163
+Abhisek,44.6,53.09253961580104,bmi+slope+rel_hr_300,cpet,ramp_test,8.492539615801036
+Karthikrishna,26.2,22.759485220619958,bmi+slope_norm,cpet,ramp_test,-3.4405147793800417
+Nirmal Kumar,61.5,67.35222124185474,bmi+slope+rel_hr_300,cpet,free_training,5.8522212418547355
+Surendhar G,58.9,58.52043539163982,bmi+slope_norm,cpet,free_training,-0.3795646083601767
+Manoj Kumar S,59.6,58.4577080821048,bmi+slope_norm,cpet,free_training,-1.1422919178952
+Niruba,56.0,56.8416647483397,bmi+slope_norm+rest HR,cpet,free_training,0.8416647483397028
+Pragadeesh SK,57.3,55.31746097464981,bmi+slope_norm,cpet,free_training,-1.9825390253501851
+Gokul V,49.0,52.80893716106068,bmi+slope_norm+rest HR,cpet,free_training,3.8089371610606833
+Akash Raj,57.0,55.22369559200196,bmi+slope+rest HR,cpet,free_training,-1.7763044079980403
+Rahul Balaji,56.6,54.36745391949111,bmi+slope+rest HR,cpet,free_training,-2.2325460805088895
+Vasan C,67.2,59.011237873383166,bmi+slope+rest HR,cpet,free_training,-8.188762126616837
+Ajay D,59.4,58.335193398277546,bmi+slope_norm,cpet,free_training,-1.0648066017224522
+Sarabeshwar L,50.6,54.34088292173904,bmi+slope_norm+rest HR,cpet,free_training,3.7408829217390362
+Vignesh V,56.3,57.877981343817034,bmi+slope (current v15),cpet,free_training,1.5779813438170365
+Sri Ashwath,66.7,58.91433748736344,bmi+slope+rest HR,cpet,free_training,-7.785662512636563
+Gokul Krishna,47.1,57.43841118978197,bmi+slope (current v15),labels.csv,free_training,10.338411189781965
+Jayaraman T,58.8,55.85883144076373,bmi+slope_norm,labels.csv,free_training,-2.9411685592362673
+Mithra M R,50.0,68.68858184782869,bmi+slope_norm+rest HR,labels.csv,free_training,18.688581847828686
+Yuvan Shravan S,42.2,55.97949057195293,bmi+slope (current v15),labels.csv,free_training,13.779490571952927

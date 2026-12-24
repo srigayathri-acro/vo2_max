@@ -1,0 +1,45 @@
+2026-11-25 08:59:32,109 fixed setup +-30 d | ridge all HR+body       LOAO MAE 5.92
+2026-11-25 08:59:32,203 fixed setup +-30 d | bmi+slope               LOAO MAE 4.79
+2026-11-25 08:59:32,264 fixed setup +-30 d | slope                   LOAO MAE 4.89
+2026-11-25 08:59:32,532 fixed setup +-60 d | ridge all HR+body       LOAO MAE 5.88
+2026-11-25 08:59:32,612 fixed setup +-60 d | bmi+slope               LOAO MAE 4.60
+2026-11-25 08:59:32,685 fixed setup +-60 d | slope                   LOAO MAE 4.96
+2026-11-25 08:59:33,203 fixed setup +-120 d | ridge all HR+body      LOAO MAE 5.61
+2026-11-25 08:59:33,440 fixed setup +-120 d | bmi+slope              LOAO MAE 4.54
+2026-11-25 08:59:33,537 fixed setup +-120 d | slope                  LOAO MAE 4.88
+2026-11-25 08:59:34,800 nested  Yesh             chose +-120 d | bmi+slope           
+2026-11-25 08:59:35,958 nested  Ganesh           chose +-120 d | bmi+slope           
+2026-11-25 08:59:37,728 nested  Abhisek          chose +-120 d | bmi+slope           
+2026-11-25 08:59:39,850 nested  Karthikrishna    chose +-120 d | bmi+slope           
+2026-11-25 08:59:42,010 nested  Nirmal Kumar     chose +-120 d | bmi+slope           
+2026-11-25 08:59:44,670 nested  Surendhar G      chose +-120 d | bmi+slope           
+2026-11-25 08:59:46,636 nested  Manoj Kumar S    chose +-60 d | bmi+slope            
+2026-11-25 08:59:48,441 nested  Niruba           chose +-120 d | bmi+slope           
+2026-11-25 08:59:49,797 nested  Pragadeesh SK    chose +-120 d | bmi+slope           
+2026-11-25 08:59:51,367 nested  Gokul V          chose +-120 d | bmi+slope           
+2026-11-25 08:59:52,689 nested  Akash Raj        chose +-120 d | bmi+slope           
+2026-11-25 08:59:53,814 nested  Rahul Balaji     chose +-120 d | bmi+slope           
+2026-11-25 08:59:55,012 nested  Vasan C          chose +-120 d | bmi+slope           
+2026-11-25 08:59:56,439 nested  Ajay D           chose +-120 d | bmi+slope           
+2026-11-25 08:59:57,827 nested  Sarabeshwar L    chose +-120 d | bmi+slope           
+2026-11-25 08:59:58,826 nested  Vignesh V        chose +-120 d | bmi+slope           
+2026-11-25 08:59:59,844 nested  Sri Ashwath      chose +-120 d | bmi+slope           
+2026-11-25 09:00:00,863 nested  Gokul Krishna    chose +-120 d | bmi+slope           
+2026-11-25 09:00:01,929 nested  Jayaraman T      chose +-120 d | bmi+slope           
+2026-11-25 09:00:03,147 nested  Mithra M R       chose +-120 d | bmi+slope           
+2026-11-25 09:00:04,364 nested  Yuvan Shravan S  chose +-120 d | bmi+slope           
+2026-11-25 09:00:04,365 FINAL setup: +-120 d | bmi+slope
+  VO2max = 85.975 -1.0436 x bmi -166.3745 x slope
+2026-11-25 09:00:04,480 
+                           group                                  estimate    n   MAE  RMSE  bias  within_2_pct  within_3_pct  within_5_pct  accuracy_pct  pearson_r
+All 21 (fully nested - headline)                     fully nested (honest) 21.0  4.60  6.48  0.21         42.86         52.38         66.67         91.02       0.74
+All 21 (fully nested - headline) LOAO of final setup (slightly optimistic) 21.0  4.54  6.43  0.27         42.86         52.38         71.43         91.13       0.75
+       CPET-workbook labels (17)                     fully nested (honest) 17.0  3.20  4.67 -1.64         52.94         64.71         82.35         94.16       0.91
+       CPET-workbook labels (17) LOAO of final setup (slightly optimistic) 17.0  3.12  4.58 -1.56         52.94         64.71         88.24         94.30       0.91
+          Free-training athletes                     fully nested (honest) 17.0  5.09  7.07  0.05         47.06         47.06         58.82         90.48       0.01
+          Free-training athletes LOAO of final setup (slightly optimistic) 17.0  5.02  7.01  0.12         47.06         47.06         64.71         90.62       0.03
+              Ramp-test athletes                     fully nested (honest)  4.0  2.52  2.85  0.89         25.00         75.00        100.00         93.30       0.93
+              Ramp-test athletes LOAO of final setup (slightly optimistic)  4.0  2.52  2.85  0.89         25.00         75.00        100.00         93.30       0.93
+           labels.csv labels (4)                     fully nested (honest)  4.0 10.58 11.30  8.07          0.00          0.00          0.00         77.66      -0.17
+           labels.csv labels (4) LOAO of final setup (slightly optimistic)  4.0 10.58 11.30  8.07          0.00          0.00          0.00         77.66      -0.17
+2026-11-25 09:00:05,051 Excel: D:\VO2 estimation\VO2max_v14_actual_vs_predicted.xlsx

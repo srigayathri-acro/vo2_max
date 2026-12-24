@@ -1,0 +1,52 @@
+# VO2max-from-wearable v3  (15 athletes). Everything you may want to change lives here.
+paths:
+  data_dir: data/dataset        # folder that contains WEARABLE/ and CPET/   (or --data-dir / env VO2_DATA_DIR)
+  wearable: WEARABLE
+  cpet: CPET
+  output_dir: output
+  models_dir: models
+
+# session_type: free_training = weeks of ordinary training | ramp_test = sensor worn during the CPET itself
+# shared_folder: true -> several athletes share one wearable folder; sessions are assigned to the athlete whose
+#                CPET clock time (start + duration, NOT heart rate) overlaps the session.
+athletes:
+  - {name: Nirmal Kumar,  wearable_folder: "Nirmal Kumar",  cpet_file: "Nirmal",        session_type: free_training}
+  - {name: Surendhar G,   wearable_folder: "Surendhar G",   cpet_file: "Surendhar",     session_type: free_training}
+  - {name: Manoj Kumar S, wearable_folder: "Manoj kumar S", cpet_file: "Manoj Kumar",   session_type: free_training}
+  - {name: Niruba,        wearable_folder: "Niruba",        cpet_file: "Niruba",        session_type: free_training}
+  - {name: Pragadeesh SK, wearable_folder: "Pragadeesh SK", cpet_file: "Pragadeesh",    session_type: free_training}
+  - {name: Gokul V,       wearable_folder: "Gokul V",       cpet_file: "Gokul",         session_type: free_training}
+  - {name: Akash Raj,     wearable_folder: "Akash Raj",     cpet_file: "Akash Raj",     session_type: free_training}
+  - {name: Rahul Balaji,  wearable_folder: "Rahul Balaji",  cpet_file: "Rahul",         session_type: free_training}
+  - {name: Vasan C,       wearable_folder: "Vasan C",       cpet_file: "Vasan",         session_type: free_training}
+  - {name: Ajay D,        wearable_folder: "Ajay D",        cpet_file: "Ajay",          session_type: free_training}
+  - {name: Sarabeshwar L, wearable_folder: "Sarabeshwar L", cpet_file: "Sarabeshwar",   session_type: free_training}
+  - {name: Yesh,          wearable_folder: "Yesh_Ganesh_Abhisek_Karthikrishna", cpet_file: "Yesh",          session_type: ramp_test, shared_folder: true}
+  - {name: Ganesh,        wearable_folder: "Yesh_Ganesh_Abhisek_Karthikrishna", cpet_file: "Ganesh",        session_type: ramp_test, shared_folder: true}
+  - {name: Abhisek,       wearable_folder: "Yesh_Ganesh_Abhisek_Karthikrishna", cpet_file: "Abhisek",       session_type: ramp_test, shared_folder: true}
+  - {name: Karthikrishna, wearable_folder: "Yesh_Ganesh_Abhisek_Karthikrishna", cpet_file: "Karthikrishna", session_type: ramp_test, shared_folder: true}
+
+cpet:
+  sheet: Data
+  header_scan_rows: 12
+  vo2max_source: results_sheet    # the "Max" VO2/Kg the lab software reports | rolling_30s = best 30-s mean of breath data
+  exclude_if_rer_below: null
+  timezone_offset_hours: 5.5
+shared_session: {pad_s: 120}      # a shared-folder session belongs to an athlete if it overlaps [test start-pad, test end+pad]
+
+cleaning: {hr_min: 35, hr_max: 230, hr_jump_fraction: 0.20, hr_jump_max_gap_s: 10, rms_max: 10000}
+windowing: {window_s: 60, step_s: 10, max_interp_gap_s: 9, min_valid_fraction: 0.70}
+
+features:
+  hr_max_percentile: 99.5
+  hr_rest_percentile: 2
+  slope_rms_lo: 50                # HR-vs-RMS slope is fitted on 60-s windows with RMS in [lo, hi]
+  slope_rms_hi: 700
+  hrr_band: [0.5, 0.8]            # %HRR band used for the RMS-per-%HRR ("pulse") feature
+model:
+  seed: 42
+  ridge_alpha: 0.000001           # ~ ordinary least squares; raise (e.g. 1-3) for stronger shrinkage
+  et_trees: 400
+  et_min_leaf: 2
+  within_ci: [2, 3, 5]
+  interval_quantile: 0.8          # width of the reported prediction range (from LOAO residuals)

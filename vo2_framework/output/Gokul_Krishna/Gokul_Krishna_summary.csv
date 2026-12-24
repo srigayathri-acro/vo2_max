@@ -1,0 +1,2 @@
+athlete,sport,n_sessions,hours_recorded,vo2max_est_ml_kg_min,vo2max_low,vo2max_high,vo2max_raw_curve_based,hr_max_used,peak_vo2_30s_ml_kg_min,mean_vo2_ml_kg_min,share_rest,share_moving,share_sprint,sprint_minutes,model_layer,rms_edges_rest_moving_sprint
+Gokul Krishna,sprint,212,306.04,66.6,60.4,72.8,62.8,193.6,63.0,25.8,0.444,0.46,0.094,1732.7,HR (lab-trained) + RMS state,"[36, 198]"

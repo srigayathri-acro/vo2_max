@@ -1,0 +1,2 @@
+athlete,days,vo2max_median,vo2max_p10,vo2max_p90,fitness_class_median,sex,age,height_cm,weight_kg,rest_offset_bpm,model
+Sarabeshwar L,176,46.30,46.05,46.74,4,M,21.70,170.20,65.70,25.00,sex+age+height+resting HR

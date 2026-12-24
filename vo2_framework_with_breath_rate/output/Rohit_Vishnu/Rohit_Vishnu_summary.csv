@@ -1,0 +1,2 @@
+athlete,sport,n_sessions,hours_recorded,vo2max_est_ml_kg_min,vo2max_low,vo2max_high,vo2max_raw_curve_based,hr_max_used,peak_vo2_30s_ml_kg_min,mean_vo2_ml_kg_min,share_rest,share_moving,share_sprint,sprint_minutes,model_layer,rms_edges_rest_moving_sprint
+Rohit Vishnu,sprint,1,2.47,49.2,42.9,55.4,47.7,186.3,44.1,24.6,0.336,0.491,0.172,25.5,HR (lab-trained) + RMS state,"[15, 69]"

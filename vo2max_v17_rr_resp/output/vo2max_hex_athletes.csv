@@ -1,0 +1,5 @@
+athlete,profile,lab_vo2max_2025,hours,hr_rest,hr_max_obs,hrmax_age,rf_rest_RR,pct_time_hrr_gt_0p6,rf_RR_coverage_pct,vo2max_direct_HR,vo2max_direct_HR_Rf,peak_vo2_1min_HR_Rf,hex_slope_hr_rms,v16_slope_old_device,hex_slope_calibrated,vo2max_v16_calibrated,vo2max_final,confidence,diff_vs_lab
+Mithra M R,known,50.0,11.4,71.6,185.5,190.5,16.2,53.2,4.2,47.7,43.7,30.6,0.0836,0.0534,0.061,64.8,54.2,"low: female, 40 kg, outside v16 BMI range; RMS scale differs",4.2
+Sarabeshwar L,known,50.6,15.5,67.9,188.7,191.9,10.0,9.3,9.5,48.2,46.7,41.6,0.0831,0.0614,0.0607,50.4,48.6,medium,-2.0
+BOOPATHI R,"ASSUMED (M, 22 y, 65 kg, 172 cm)",,9.9,63.8,191.6,192.6,17.1,22.0,3.5,52.5,51.9,53.1,0.0562,0.0405,0.041,57.1,54.5,medium: profile assumed,
+Joseph K J,"ASSUMED (M, 22 y, 65 kg, 172 cm)",,15.0,52.2,96.2,192.6,17.8,0.0,32.3,54.1,59.8,21.7,0.1114,,0.0813,51.2,55.5,"low: profile assumed, no hard efforts (max HR 96)",

@@ -1,0 +1,9 @@
+subject,sex,age,weight_kg,rest_hr,vo2max_kgmin,pred_kgmin,class_true,class_pred
+400 m Akash Raj 20250624 CPET BxB_20250923151619,M,22.55,72.95,82.4,58.06,47.76,6,4
+400m Gnanadhesik M Excel file,M,19.29,68.5,79.5,65.56,54.04,7,5
+400m Naganathan pandi 20250311 CPET BxB_20250326103612 (1),M,28.88,63.5,78.07,65.49,46.99,7,4
+400m Rahul Balaji Excel file (1),M,21.58,66.25,95.5,57.08,49.71,6,4
+400m Vasan C 20250311 CPET BxB_20250923151924,M,21.11,64.7,61.0,67.52,56.44,7,5
+400m Vasan C Excel file (1),M,21.38,64.7,65.33,55.24,55.7,5,5
+D Ajay 20250303 CPET BxB_20250519152435 (2),M,22.33,74.5,77.0,60.17,48.13,6,4
+L Sarabeshwar 20250125 CPET BxB_20250923145205,M,21.7,65.7,93.0,52.0,46.07,5,4

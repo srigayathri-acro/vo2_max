@@ -1,0 +1,2 @@
+athlete,sport,n_sessions,hours_recorded,vo2max_est_ml_kg_min,vo2max_low,vo2max_high,vo2max_raw_curve_based,hr_max_used,peak_vo2_30s_ml_kg_min,mean_vo2_ml_kg_min,share_rest,share_moving,share_sprint,sprint_minutes,model_layer,rms_edges_rest_moving_sprint
+Nirmal Kumar,sprint,31,65.25,58.3,52.1,64.6,57.4,186.2,57.8,26.2,0.52,0.42,0.06,234.6,HR (lab-trained) + RMS state,"[40, 196]"

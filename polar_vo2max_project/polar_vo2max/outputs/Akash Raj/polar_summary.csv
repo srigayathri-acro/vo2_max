@@ -1,0 +1,2 @@
+athlete,days,vo2max_median,vo2max_p10,vo2max_p90,fitness_class_median,sex,age,height_cm,weight_kg,rest_offset_bpm,model
+Akash Raj,151,47.54,47.04,48.15,4,M,22.55,181.10,72.95,25.00,sex+age+height+resting HR

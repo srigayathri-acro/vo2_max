@@ -1,0 +1,2 @@
+athlete,sport,n_sessions,hours_recorded,vo2max_est_ml_kg_min,vo2max_low,vo2max_high,vo2max_raw_curve_based,hr_max_used,peak_vo2_30s_ml_kg_min,mean_vo2_ml_kg_min,share_rest,share_moving,share_sprint,sprint_minutes,model_layer,rms_edges_rest_moving_sprint
+Akash Raj,sprint,93,165.54,56.4,49.8,63.1,55.8,184.3,56.0,30.2,0.34,0.548,0.11,1090.0,HR (lab-trained) + RMS state,"[23, 188]"

@@ -1,0 +1,16 @@
+athlete,session_type,actual,pred,feats,err,abs_err
+Nirmal Kumar,free_training,61.5,64.28,"bmi,slope",2.78,2.78
+Surendhar G,free_training,58.9,58.64,"bmi,slope",-0.26,0.26
+Manoj Kumar S,free_training,59.6,52.24,"bmi,slope",-7.36,7.36
+Niruba,free_training,56.0,57.35,"bmi,slope",1.35,1.35
+Pragadeesh SK,free_training,57.3,54.69,"bmi,slope",-2.61,2.61
+Gokul V,free_training,49.0,51.24,"bmi,slope",2.24,2.24
+Akash Raj,free_training,57.0,56.06,"bmi,slope",-0.94,0.94
+Rahul Balaji,free_training,56.6,55.79,"bmi,slope",-0.81,0.81
+Vasan C,free_training,54.2,57.85,"bmi,slope",3.65,3.65
+Ajay D,free_training,59.4,56.68,"bmi,slope",-2.72,2.72
+Sarabeshwar L,free_training,50.6,52.24,"bmi,slope",1.64,1.64
+Yesh,ramp_test,38.3,37.92,"bmi,slope",-0.38,0.38
+Ganesh,ramp_test,44.4,42.13,"bmi,slope",-2.27,2.27
+Abhisek,ramp_test,44.6,51.16,"bmi,slope",6.56,6.56
+Karthikrishna,ramp_test,26.2,27.7,"bmi,slope",1.5,1.5

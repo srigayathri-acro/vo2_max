@@ -1,0 +1,111 @@
+# ============================================================================
+# VO2max-from-wearable configuration.  EVERYTHING you may want to change lives here.
+# Paths are relative to the project root unless absolute. You can also set the
+# environment variable VO2_DATA_DIR to point at the folder that holds the data.
+# ============================================================================
+paths:
+  data_dir: data                  # folder containing the sub-folders/files below
+  cpet_train: cpet_train          # lab CPET (running/sprint protocols)   [relative to data_dir]
+  balke: "Balke protocol datasets"  # lab CPET (Balke treadmill)           [relative to data_dir]
+  holdout: holdout_400m           # hold-out lab CPET                     [relative to data_dir]
+  wearable: wearable              # one sub-folder per athlete            [relative to data_dir]
+  paired: paired                  # simultaneous accelerometer + CPET (may be empty)
+  labels: labels.csv              # per-athlete labels                    [relative to data_dir]
+  output_dir: output
+  models_dir: models
+
+labels:
+  columns: {person_id: person_id, vo2max: vo2max, age: age, resting_hr: resting_hr,
+            sex: sex, weight_kg: weight_kg, height_cm: height_cm}
+  vo2max_unit: ml_kg_min          # ml_kg_min | ml_min   (label unit. Audit: values 42-62 => mL/kg/min)
+  sex_coding: {M: 1, F: 0}
+  # label name -> extra names under which the SAME person appears in wearable/ or CPET files.
+  # Verified in the audit through the shared athlete_id inside the wearable CSVs.
+  name_aliases:
+    "Yuvan Shravan S": ["S Yuvan Saravan"]
+
+cpet:
+  sheet: Data
+  header_scan_rows: 12            # rows scanned to find the header row (cell == "t")
+  columns:                        # accepted header names (case-insensitive), first hit wins
+    time: ["t"]
+    vo2: ["VO2"]
+    vco2: ["VCO2"]
+    rer: ["RQ", "RER", "R"]
+    hr: ["HR"]
+    vo2_kg: ["VO2/Kg", "VO2/kg"]
+    mets: ["METS"]
+    speed: ["Speed", "Vel"]
+    grade: ["Grade", "Slope"]
+    power: ["Power", "Load", "WR"]
+  vo2_kg_source: column           # column | computed  (VO2/Kg column vs VO2 / body mass)
+  vo2max_rolling_s: 30            # VO2max = highest rolling mean of this length
+  max_criteria: {rer_min: 1.10, plateau_ml_min: 150, plateau_lookback_s: 60}
+  exclude_if_rer_below: 1.10      # lab-training exclusion rule (set null to keep everything)
+  exclude_if_no_plateau: false    # plateau is rarely seen in ramp/sprint protocols -> flag only
+
+lab:
+  weight_kg_override: {}          # {"file stem": 70.2} if a file has a wrong body mass
+  use_windows_until: peak         # peak | end    (peak = drop recovery phase)
+  o2pulse_normalisation: per_kg   # per_kg (mL/kg/beat, same unit family as label) | absolute (mL/beat)
+  min_windows_per_class: 12       # windows (10 s step) a test needs in a class to give a point
+
+windowing:
+  window_s: 60
+  step_s: 10
+  min_valid_fraction: 0.70        # of the nominal samples in the window (both HR and RMS)
+  nominal_period_s: 3
+
+cleaning:
+  hr_min: 35
+  hr_max: 230
+  hr_jump_fraction: 0.20          # drop HR that jumps > 20 % vs last kept value
+  hr_jump_max_gap_s: 10           # ...only if last kept value is <= this many seconds old
+  rms_max: 10000
+  nonwear_flat_min_s: 300         # flat/zero RMS for >= this many seconds ...
+  nonwear_eps: 1.0e-9             # ... (|diff| <= eps) AND implausible/missing HR => non-wear
+  use_hr_quality: false           # HR-Quality stream semantics are not documented -> off
+  hr_quality_min: 0.5
+
+athletes:
+  min_valid_hours: 32
+  hr_max_source: observed         # observed (p99.5 of cleaned HR) | tanaka (208-0.7*age) | 220_minus_age
+  hr_max_percentile: 99.5
+  resting_hr_source: readiness    # readiness (median of morning sessions) | label | hr_percentile
+  resting_hr_fallback_percentile: 1
+  streams:                        # substring that identifies each stream file / zip
+    accel: "Accelerometer-RMS"
+    hr: "Corrected-HR-Training"
+    hr_quality: "HR-Quality-Training"
+    hr_readiness: "Corrected-HR-Readiness"
+    training_metrics: "Training-Metrics"
+
+classes:
+  names: [sedentary, moderate, vigorous]
+  mets_bounds: [3.0, 6.0]         # lab classes: <3, 3-6, >=6 METs
+  # wearable RMS classes: fitted inside every training fold
+  rms_method: proxy_grid          # proxy_grid | percentile | fixed
+  hrr_bounds_method: learn_from_lab   # learn_from_lab | fixed
+  hrr_bounds_fixed: [0.30, 0.60]
+  rms_percentile_fallback: [50, 85]
+  rms_fixed: [20, 120]
+  grid_percentiles: [2, 4, 6, 8, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55, 60, 65, 70, 75, 80, 85, 90, 95]
+  grid_max_windows: 60000
+  min_windows_per_class: 30       # wearable: windows (10 s step) an athlete needs per class
+
+model:
+  per_class_method: ols           # ols | ridge
+  ridge_alpha: 1.0
+  aggregation: class_mean         # class_mean | time_weighted   (both are always reported)
+  calibration_params: pw          # 1 = scale c ; 2 = scale c + offset d ; pw = c * pulse**p (2 params). All variants are always reported.
+                                  # NOTE: 'pw' was added after the 1-parameter variant failed in LOSO (see results.md)
+  anthro_ridge_alpha: 3.0
+  anthro_features: [age, sex, weight_kg, height_cm]
+
+validation:
+  bootstrap_reps: 2000
+  seed: 42
+
+runtime:
+  cache_windows: true
+  log_level: INFO

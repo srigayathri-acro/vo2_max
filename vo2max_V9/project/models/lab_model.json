@@ -1,0 +1,145 @@
+{
+  "equations": {
+    "0": {
+      "a": 7.410586629167028,
+      "b": 509.29894623691786,
+      "n": 12,
+      "r": 0.8628519685466969,
+      "rmse_fit": 5.92168670260961,
+      "ok": true
+    },
+    "1": {
+      "a": -9.755529854400244,
+      "b": 344.5234669326826,
+      "n": 29,
+      "r": 0.7079796926279851,
+      "rmse_fit": 7.374677558197929,
+      "ok": true
+    },
+    "2": {
+      "a": -0.12912458001127192,
+      "b": 208.45207583054386,
+      "n": 56,
+      "r": 0.9111075879864442,
+      "rmse_fit": 3.9943807787429573,
+      "ok": true
+    }
+  },
+  "hrr_bounds": [
+    0.20000000000000007,
+    0.5000000000000002
+  ],
+  "hrr_score": 0.8177314686299285,
+  "norm": "per_kg",
+  "mets_bounds": [
+    3.0,
+    6.0
+  ],
+  "class_names": [
+    "sedentary",
+    "moderate",
+    "vigorous"
+  ],
+  "n_tests": 57,
+  "test_ids": [
+    "100 m Nirmal Kumar 20250131 CPET BxB_20250326102650 (1)",
+    "100,200m Gaurav Kumar 20241210 CPET BxB_20250919114617",
+    "100m Vishaal Ramesh 20230817 CPET BxB_20250923152936",
+    "110M Surendhar G 20250303 CPET BxB_20250326103356 (1)",
+    "200,400m Manoj Kumar (1)",
+    "200,400m Pragadeesh SK Excel File 2 (1)",
+    "200,400m Vignesh M 20250131 CPET BxB_20250326110745",
+    "200m Gokul V @2",
+    "A Mohanraj 20240712 CPET BxB_20260112155504",
+    "Aadil Muhammed 20240705 CPET",
+    "Abraham Chris ebison 20231101 CPET BxB_20251224163820",
+    "Ali Mohamad 20231023 CPET",
+    "Annuman Sathwik  20240705 CPET",
+    "Banerjee Subhadeep  20231031 CPET BxB_20260112155351",
+    "Bhattacharjee Kaushik 20240724 CPET BxB_20260112155836",
+    "Budhavarapu Sathya Sai Charan 20231102 CPET",
+    "Chandra Deepak 20240726 CPET",
+    "Debraj Devangshi 20240708 CPET",
+    "Deconda Narendra 20231115 CPET",
+    "Hedge Kartik 20231012 CPET",
+    "J Kumar Naveen 20240730 CPET BxB_20251226114400",
+    "Kimparaju Trishul 20240705 CPET BxB_20251226150848",
+    "Krishna Abirami 20240710 CPET BxB_20251226150731",
+    "Kumar Mathan 20240729 CPET BxB_20260112160439",
+    "Kumar Naveen 20231020 CPET",
+    "Kumar Naveen 20240726 CPET BxB_20260112160251",
+    "M Laxman 20240729 CPET BxB_20260112160542",
+    "M Sachinanandham 20231114 CPET",
+    "M V Akhil  20231110 CPET",
+    "Mankodi Ishan 20240709 CPET",
+    "Mehta Yash  20231011 CPET",
+    "Nandukar Aditya 20231030 CPET",
+    "Narayan Birnachi 20240718 CPET",
+    "P Sadgun 20240801 CPET BxB_20260112160733",
+    "P Sirish 20240716 CPET",
+    "Patel Abhishek 20240731 CPET BxB_20260112160635",
+    "Priya Medhaa 20240723 CPET",
+    "R Karthikeyan 20240717 CPET",
+    "R Rahul 20240730 CPET BxB_20251226114621",
+    "RM Raghavendra 20240801 CPET",
+    "Raj Ankit  20240722 CPET BxB_20260112155635",
+    "Rangarajan Avinash 20240717 CPET",
+    "Reddy Ravi Ram 20231013 CPET",
+    "S Arjun 20240716 CPET",
+    "SB Sanjeev 20240709 CPET",
+    "Sagar Anjana 20240723 CPET",
+    "Sampathkumar Kaarunya 20240709 CPET",
+    "Santra Abirmoya  20231115 CPET",
+    "Shri Dharani 20240801 CPET",
+    "Sulige Abhiram  20231109 CPET BxB_20251224164358",
+    "Syed Afroz 20231012 CPET",
+    "T Akhil 20240718 CPET BxB_20251224175539",
+    "T Anil 20240708 CPET",
+    "T Yuvanandhan 20240724 CPET BxB_20251226134108",
+    "Vardhini Harsha  20240802 CPET BxB_20251226121226",
+    "Yadav Anjali 20240717 CPET",
+    "garg Aakar 20231025 CPET"
+  ],
+  "excluded_tests": [
+    {
+      "test_id": "100,200H Sri Ashwath 20250307 CPET BxB_20250326102734",
+      "exclude_reason": "peak RER 0.95 < 1.1"
+    },
+    {
+      "test_id": "200,400m Niruba 20250219 CPET BxB_20250923145655",
+      "exclude_reason": "peak RER 1.09 < 1.1"
+    },
+    {
+      "test_id": "200m Gokul V 20250103 CPET BxB_20250924184055",
+      "exclude_reason": "peak RER 1.08 < 1.1"
+    },
+    {
+      "test_id": "Amin Ketan 20240712 CPET BxB_20251224174226",
+      "exclude_reason": "peak RER 1.06 < 1.1"
+    },
+    {
+      "test_id": "chourasia Salil 20231021 CPET",
+      "exclude_reason": "peak RER 0.74 < 1.1"
+    },
+    {
+      "test_id": "Iyer Shivan 20231110 CPET",
+      "exclude_reason": "peak RER 1.05 < 1.1"
+    },
+    {
+      "test_id": "Nanda Prateek 20231021 CPET",
+      "exclude_reason": "peak RER 1.03 < 1.1"
+    },
+    {
+      "test_id": "panda pranat 20231026 CPET BxB_20260112155015",
+      "exclude_reason": "peak RER 1.01 < 1.1"
+    },
+    {
+      "test_id": "Patil Sheetal  20231017 CPET",
+      "exclude_reason": "peak RER 1.00 < 1.1"
+    },
+    {
+      "test_id": "Sasikumar Sritha 20240725 CPET",
+      "exclude_reason": "peak RER 1.00 < 1.1"
+    }
+  ]
+}

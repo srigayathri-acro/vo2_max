@@ -1,0 +1,6 @@
+method,n,MAE,RMSE,bias,r
+extrap_HR-only,75,7.53,9.43,-1.42,0.53
+extrap_HR+Rf,75,7.6,9.49,-2.26,0.55
+direct_HR-only,75,5.78,7.26,-0.28,0.74
+direct_HR+Rf,75,5.59,7.03,-0.48,0.76
+mean_baseline,75,9.0,10.64,-0.0,

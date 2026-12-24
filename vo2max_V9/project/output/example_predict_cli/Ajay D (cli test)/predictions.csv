@@ -1,0 +1,7 @@
+method,prediction,unit,model_version
+"Design 1 (lab equations + calibration), class mean",52.54581689929331,ml/kg/min,0.1.0+16a603b4
+"Design 1, time-weighted",53.51423878748569,ml/kg/min,0.1.0+16a603b4
+"Design 2 (direct per-class RMS/HR), class mean",53.506586406719435,ml/kg/min,0.1.0+16a603b4
+"Design 2, time-weighted",53.44979356299753,ml/kg/min,0.1.0+16a603b4
+Mean of training labels (no information),52.830000000000005,ml/kg/min,0.1.0+16a603b4
+Anthropometrics only (ridge),54.810673139218665,ml/kg/min,0.1.0+16a603b4

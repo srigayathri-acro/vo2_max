@@ -1,0 +1,23 @@
+Abhisek 52.0 +-120d | bmi+slope+hr_rest | huber | CPET labels only
+Ajay D 58.2 +-120d | bmi+slope | huber | CPET labels only
+Akash Raj 55.8 +-120d | bmi+slope+hr_rest | huber | CPET labels only
+Ganesh 42.5 +-120d | bmi+slope | huber | CPET labels only
+Gokul Krishna 57.4 +-120d | bmi+slope | huber | CPET labels only
+Gokul V 52.6 +-120d | bmi+slope+hr_rest | huber | CPET labels only
+Jayaraman T 56.7 +-120d | bmi+slope | huber | CPET labels only
+Karthikrishna 26.7 +-120d | bmi+slope | huber | CPET labels only
+Manoj Kumar S 60.3 +-120d | bmi+slope+hr_rest | huber | CPET labels only
+Mithra M R 66.9 +-120d | bmi+slope+hr_rest | huber | CPET labels only
+Nirmal Kumar 67.0 +-120d | bmi+slope | huber | CPET labels only
+Niruba 56.7 +-120d | bmi+slope+hr_rest | huber | CPET labels only
+Pragadeesh SK 55.6 +-120d | bmi+slope+hr_rest | huber | CPET labels only
+Rahul Balaji 54.4 +-120d | bmi+slope+hr_rest | huber | CPET labels only
+Sarabeshwar L 52.9 +-120d | bmi+slope | huber | CPET labels only
+Sri Ashwath 57.9 +-120d | bmi+slope+hr_rest | huber | CPET labels only
+Surendhar G 58.3 +-120d | bmi+slope | huber | CPET labels only
+Vasan C 58.4 +-120d | bmi+slope+hr_rest | huber | CPET labels only
+Vignesh V 57.9 +-120d | bmi+slope | huber | CPET labels only
+Yesh 39.0 +-120d | bmi+slope+hr_rest | huber | CPET labels only
+Yuvan Shravan S 56.0 +-120d | bmi+slope | huber | CPET labels only
+all MAE 4.41 RMSD 6.41 within5 67%
+cpet MAE 2.91 RMSD 4.04 within5 76%
